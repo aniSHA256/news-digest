@@ -8,6 +8,7 @@ They are not printed or written to disk.
 import shutil
 import subprocess
 import sys
+import time
 from getpass import getpass
 from pathlib import Path
 
@@ -43,6 +44,22 @@ def save(repo: str, name: str, value: str) -> None:
     subprocess.run([GH, "secret", "set", name, "--repo", repo], input=value, text=True, check=True)
 
 
+def find_chat(token: str, wait_seconds: int = 600) -> int:
+    """Wait for a private message to the bot and confirm who it is from."""
+    declined, deadline = set(), time.monotonic() + wait_seconds
+    while time.monotonic() < deadline:
+        for update in telegram(token, "getUpdates"):
+            chat = update.get("message", {}).get("chat", {})
+            if chat.get("type") != "private" or chat["id"] in declined:
+                continue
+            name = chat.get("first_name") or chat.get("username") or chat["id"]
+            if input(f"Message received. Send the digest to {name}? [y/n] ").strip().lower() == "y":
+                return chat["id"]
+            declined.add(chat["id"])
+        time.sleep(2)
+    sys.exit("No message arrived in 10 minutes. Run this again when you are ready.")
+
+
 def main() -> None:
     repo = repo_name()
     print(f"Saving keys to {repo}. Nothing you paste will be shown.\n")
@@ -54,28 +71,18 @@ def main() -> None:
         sys.exit(f"Claude rejected the key ({e.status_code}).")
     except anthropic.APIConnectionError:
         sys.exit("Could not reach the Claude API. Check your connection and try again.")
-    print("Claude key works.\n")
+    save(repo, "ANTHROPIC_API_KEY", key)
+    print("Claude key works and is saved.\n")
 
     token = getpass("Telegram bot token: ").strip()
     bot = telegram(token, "getMe")["username"]
-    input(f"Open https://t.me/{bot}, press Start, send it any message, then press Enter here... ")
-    chats = {
-        u["message"]["chat"]["id"]: u["message"]["chat"]
-        for u in telegram(token, "getUpdates")
-        if u.get("message", {}).get("chat", {}).get("type") == "private"
-    }
-    if not chats:
-        sys.exit("No message found. Send the bot a message and run this again.")
-    for chat_id, chat in chats.items():
-        name = chat.get("first_name") or chat.get("username") or chat_id
-        if input(f"Send the digest to {name}? [y/n] ").strip().lower() == "y":
-            break
-    else:
-        sys.exit("No chat chosen.")
+    save(repo, "TELEGRAM_BOT_TOKEN", token)
+    print("Telegram token works and is saved.\n")
+    print(f"Now open https://t.me/{bot} and send it the message: hi")
+    print("Waiting for it here, no need to press anything...")
+    chat_id = find_chat(token)
     telegram(token, "sendMessage", chat_id=chat_id, text="Your tech news digest will arrive here.")
 
-    save(repo, "ANTHROPIC_API_KEY", key)
-    save(repo, "TELEGRAM_BOT_TOKEN", token)
     save(repo, "TELEGRAM_CHAT_ID", str(chat_id))
     print("\nDone. All three secrets are saved.")
 
