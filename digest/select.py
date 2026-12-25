@@ -1,7 +1,8 @@
 """Merge duplicate stories and choose what goes in the digest."""
 import re
+from collections import Counter
 
-from .config import MAX_ITEMS, MAX_PER_SOURCE
+from .config import MAX_ITEMS, MAX_PER_SOURCE, SECTION_SHARE
 
 STOP = set("a an and are as at be by for from how in into is it its new of on or our s that the this to with your you".split())
 
@@ -38,8 +39,8 @@ def leftover(items: list[dict], picked: list[dict]) -> list[dict]:
 
 
 def choose(scored: list[dict], min_scores: dict[str, int]) -> list[dict]:
-    """Best items first, one per story, with a cap per source."""
-    picked, stories, per_source = [], {}, {}
+    """Best items first, one per story, with limits per source and section."""
+    stories, eligible = {}, []
     for item in sorted(scored, key=lambda i: (-i["score"], i["id"])):
         if item["score"] < min_scores.get(item["source"], 6):
             continue
@@ -47,10 +48,17 @@ def choose(scored: list[dict], min_scores: dict[str, int]) -> list[dict]:
         if story and story in stories:
             merge(stories[story], item)
             continue
-        if len(picked) >= MAX_ITEMS or per_source.get(item["source"], 0) >= MAX_PER_SOURCE:
-            continue
-        per_source[item["source"]] = per_source.get(item["source"], 0) + 1
-        picked.append(item)
         if story:
             stories[story] = item
-    return picked
+        eligible.append(item)
+
+    picked, per_source, per_section = [], Counter(), Counter()
+    for share in (SECTION_SHARE, MAX_ITEMS):  # the second pass fills any space left
+        for item in eligible:
+            source, section = item["source"], item.get("section")
+            if (len(picked) < MAX_ITEMS and item not in picked
+                    and per_source[source] < MAX_PER_SOURCE and per_section[section] < share):
+                picked.append(item)
+                per_source[source] += 1
+                per_section[section] += 1
+    return sorted(picked, key=lambda i: (-i["score"], i["id"]))

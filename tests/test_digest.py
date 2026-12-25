@@ -360,3 +360,12 @@ def test_article_link_can_come_from_the_summary(monkeypatch):
     monkeypatch.setattr(collect, "fetch", lambda url, timeout=20: feed)
     assert collect.read_feed(Source("Agg", "u", link_in_summary=True))[0]["url"] == "https://news.com/a?x=1&y=2"
     assert collect.read_feed(Source("Agg", "u"))[0]["url"] == "https://agg.com/p1"
+
+
+def test_big_news_leaves_room_for_other_sections():
+    news = [item(n, f"N{n}", score=9, story=f"n{n}", section="big_tech") for n in range(100, 120)]
+    posts = [item(n, f"P{n}", score=7, story=f"p{n}", section="practices") for n in range(200, 205)]
+    out = choose(news + posts, {})
+    assert len(out) == MAX_ITEMS
+    assert sum(i["section"] == "practices" for i in out) == 5
+    assert len(choose(news, {})) == MAX_ITEMS  # a quiet day for posts still fills up

@@ -20,6 +20,7 @@ MAX_AGE_DAYS = 3
 MAX_CANDIDATES = 240  # newest items scored per digest, a guard against runaway cost
 MAX_ITEMS = 15
 MAX_PER_SOURCE = 3
+SECTION_SHARE = 7  # a section goes past this only if other sections leave room
 DEFAULT_MIN_SCORE = 6
 
 SECTIONS = {
