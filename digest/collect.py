@@ -88,7 +88,11 @@ def read_feed(source: Source) -> list[dict]:
             continue
         stamp = e.get("published_parsed") or e.get("updated_parsed")
         published = datetime.fromtimestamp(calendar.timegm(stamp), timezone.utc) if stamp else None
-        items.append(make_item(source, e.title, e.link, published, e.get("summary", "")))
+        summary, link = e.get("summary", ""), e.link
+        if source.link_in_summary:
+            found = re.search(r'href="(https?://[^"]+)"', summary, re.I)
+            link = html.unescape(found[1]) if found else link
+        items.append(make_item(source, e.title, link, published, summary))
     return items
 
 

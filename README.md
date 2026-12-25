@@ -1,6 +1,6 @@
 # Tech News Digest Agent
 
-Collects AI and software engineering news from 30+ sources, picks what is worth reading, and sends a short daily summary with links to Telegram and email.
+Collects AI and software engineering news from 40+ sources, picks what is worth reading, and sends a short daily summary with links to Telegram and email.
 
 ## How it works
 

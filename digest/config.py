@@ -39,6 +39,7 @@ class Source:
     type: str = "feed"
     link_prefix: str = ""
     min_score: int = DEFAULT_MIN_SCORE
+    link_in_summary: bool = False
 
 
 def load_sources(path: Path = SOURCES_FILE) -> list[Source]:

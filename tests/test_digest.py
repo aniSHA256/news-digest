@@ -352,3 +352,11 @@ def test_picks_and_rest_cover_everything_with_no_extra_claude_calls(monkeypatch)
     assert [i["id"] for i in picks] == ["1"]
     assert sorted(i["id"] for i in rest) == ["3", "4", "5"]  # 2 is linked from story 1
     assert calls == ["claude-haiku-5-5", "claude-sonnet-5-6"]  # one scoring call, one summary
+
+
+def test_article_link_can_come_from_the_summary(monkeypatch):
+    feed = (b'<rss version="2.0"><channel><title>f</title><item><title>T</title><link>https://agg.com/p1</link>'
+            b'<description>&lt;A HREF="https://news.com/a?x=1&amp;amp;y=2"&gt;T&lt;/A&gt;</description></item></channel></rss>')
+    monkeypatch.setattr(collect, "fetch", lambda url, timeout=20: feed)
+    assert collect.read_feed(Source("Agg", "u", link_in_summary=True))[0]["url"] == "https://news.com/a?x=1&y=2"
+    assert collect.read_feed(Source("Agg", "u"))[0]["url"] == "https://agg.com/p1"

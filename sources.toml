@@ -1,6 +1,8 @@
 # Each source: name, url, and optionally
 #   type      = "feed" (default) or "page" (a listing page with no feed)
 #   min_score = the score an item needs to be picked (default 6)
+#   link_in_summary = true when the feed links to its own page and the
+#               article link is the first one in the summary
 
 [[source]]
 name = "OpenAI"
@@ -143,3 +145,47 @@ min_score = 7
 [[source]]
 name = "Pragmatic Engineer"
 url = "https://newsletter.pragmaticengineer.com/feed"
+
+# Major news
+
+[[source]]
+name = "NVIDIA Newsroom"
+url = "https://nvidianews.nvidia.com/releases.xml"
+
+[[source]]
+name = "Techmeme"
+url = "https://www.techmeme.com/feed.xml"
+link_in_summary = true
+
+[[source]]
+name = "CNBC Technology"
+url = "https://www.cnbc.com/id/19854910/device/rss/rss.html"
+min_score = 7
+
+[[source]]
+name = "BBC Technology"
+url = "https://feeds.bbci.co.uk/news/technology/rss.xml"
+min_score = 7
+
+[[source]]
+name = "New York Times Technology"
+url = "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+min_score = 7
+
+[[source]]
+name = "Bloomberg Technology"
+url = "https://feeds.bloomberg.com/technology/news.rss"
+min_score = 7
+
+[[source]]
+name = "Ars Technica AI"
+url = "https://arstechnica.com/ai/feed/"
+
+[[source]]
+name = "The Decoder"
+url = "https://the-decoder.com/feed/"
+
+[[source]]
+name = "The Register"
+url = "https://www.theregister.com/headlines.atom"
+min_score = 7
