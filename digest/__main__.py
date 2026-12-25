@@ -1,0 +1,100 @@
+"""Command line entry point.
+
+python -m digest run               collect, and send if today's digest is due
+python -m digest run --force       send now, even if one was already sent today
+python -m digest preview           show what is new; no keys, nothing sent or saved
+python -m digest preview --write   the same with scores and summaries (needs a Claude key)
+"""
+import argparse
+import os
+from datetime import datetime, timedelta, timezone
+
+import anthropic
+
+from . import article, collect, llm, store, telegram
+from .config import (
+    MAX_AGE_DAYS, MAX_CANDIDATES, PROFILE_FILE, SEND_AFTER, STATE_FILE, TIMEZONE, load_sources,
+)
+from .select import choose, dedupe
+
+
+def is_due(now: datetime, last_sent: str | None) -> bool:
+    local = now.astimezone(TIMEZONE)
+    return local.time() >= SEND_AFTER and last_sent != local.date().isoformat()
+
+
+def add_pending(state: dict, items: list[dict], now: datetime) -> None:
+    """Queue new items, dropping any that have waited too long."""
+    for item in items:
+        item["found"] = now.isoformat()
+    cutoff = (now - timedelta(days=MAX_AGE_DAYS)).isoformat()
+    state["pending"] = [i for i in state["pending"] + items if i["found"] >= cutoff]
+
+
+def write_digest(items: list[dict], sources: list) -> list[dict]:
+    client, usage = anthropic.Anthropic(), llm.Usage()
+    newest = sorted(items, key=lambda i: i["published"] or i["found"], reverse=True)
+    if len(newest) > MAX_CANDIDATES:
+        print(f"warning: scoring the newest {MAX_CANDIDATES} of {len(newest)} items")
+    scored = llm.score(client, dedupe(newest[:MAX_CANDIDATES]), PROFILE_FILE.read_text(), usage)
+    chosen = choose(scored, {s.name: s.min_score for s in sources})
+    texts = article.read_all(chosen)
+    for item in chosen:
+        item["excerpt_only"] = not texts[item["id"]]
+    written = llm.summarise(client, chosen, texts, usage)
+    print(f"scored {len(scored)}, chose {len(chosen)}. Tokens: {usage}")
+    if written and all(i.get("unsummarised") for i in written):
+        raise RuntimeError("every summary failed")
+    return written
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="digest")
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("run").add_argument("--force", action="store_true")
+    sub.add_parser("preview").add_argument("--write", action="store_true")
+    args = parser.parse_args()
+
+    now = datetime.now(timezone.utc)
+    sources = load_sources()
+    state = store.load(STATE_FILE)
+    items, errors = collect.collect(sources, state, now)
+    print(f"{len(items)} new items from {len(sources) - len(errors)} of {len(sources)} sources")
+    for name, error in errors.items():
+        print(f"warning: {name}: {error}")
+    if len(errors) == len(sources):
+        raise SystemExit("every source failed")
+    add_pending(state, items, now)
+
+    if args.command == "preview":
+        if args.write:
+            print("\n\n=====\n\n".join(
+                telegram.build(write_digest(state["pending"], sources), now.astimezone(TIMEZONE))))
+        else:
+            for i in dedupe(state["pending"]):
+                print(f"- [{i['source']}] {i['title']}\n  {i['url']}")
+        return
+
+    state["source_errors"] = {
+        name: state["source_errors"].get(name, 0) + 1 for name in errors
+    }  # consecutive failures
+    store.save(STATE_FILE, state, now)  # keep what was collected even if sending fails
+
+    if not (args.force or is_due(now, state["last_sent"])):
+        print("digest not due")
+        return
+    token, chat_id = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    digest = write_digest(state["pending"], sources) if state["pending"] else []
+    local = now.astimezone(TIMEZONE)
+    if digest:
+        telegram.send(token, chat_id, telegram.build(digest, local))
+    else:
+        telegram.send(token, chat_id, ["No stories worth your time today."])
+    state["last_sent"] = local.date().isoformat()
+    state["pending"] = []
+    store.save(STATE_FILE, state, now)
+    print(f"sent {len(digest)} stories")
+
+
+if __name__ == "__main__":
+    main()

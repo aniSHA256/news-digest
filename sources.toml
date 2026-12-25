@@ -1,0 +1,145 @@
+# Each source: name, url, and optionally
+#   type      = "feed" (default) or "page" (a listing page with no feed)
+#   min_score = the score an item needs to be picked (default 6)
+
+[[source]]
+name = "OpenAI"
+url = "https://openai.com/news/rss.xml"
+
+[[source]]
+name = "Anthropic News"
+url = "https://www.anthropic.com/news"
+type = "page"
+link_prefix = "/news/"
+
+[[source]]
+name = "Anthropic Engineering"
+url = "https://www.anthropic.com/engineering"
+type = "page"
+link_prefix = "/research/"
+
+[[source]]
+name = "Google AI"
+url = "https://blog.google/technology/ai/rss/"
+
+[[source]]
+name = "Google DeepMind"
+url = "https://deepmind.google/blog/rss.xml"
+
+[[source]]
+name = "Engineering at Meta"
+url = "https://engineering.fb.com/feed/"
+
+[[source]]
+name = "Microsoft AI"
+url = "https://news.microsoft.com/source/topics/ai/feed/"
+
+[[source]]
+name = "Microsoft DevBlogs"
+url = "https://devblogs.microsoft.com/feed/"
+
+[[source]]
+name = "NVIDIA"
+url = "https://blogs.nvidia.com/feed/"
+
+[[source]]
+name = "AWS Machine Learning"
+url = "https://aws.amazon.com/blogs/machine-learning/feed/"
+min_score = 7
+
+[[source]]
+name = "Apple Newsroom"
+url = "https://www.apple.com/newsroom/rss-feed.rss"
+min_score = 7
+
+[[source]]
+name = "Hugging Face"
+url = "https://huggingface.co/blog/feed.xml"
+
+[[source]]
+name = "GitHub Blog"
+url = "https://github.blog/feed/"
+
+[[source]]
+name = "TechCrunch AI"
+url = "https://techcrunch.com/category/artificial-intelligence/feed/"
+
+[[source]]
+name = "The Verge AI"
+url = "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+
+[[source]]
+name = "Latent Space"
+url = "https://www.latent.space/feed"
+
+[[source]]
+name = "Simon Willison"
+url = "https://simonwillison.net/atom/everything/"
+
+[[source]]
+name = "Hamel Husain"
+url = "https://hamel.dev/index.xml"
+
+[[source]]
+name = "LangChain"
+url = "https://www.langchain.com/blog/rss.xml"
+min_score = 7
+
+[[source]]
+name = "Towards Data Science"
+url = "https://towardsdatascience.com/feed"
+min_score = 7
+
+[[source]]
+name = "Medium: LLM"
+url = "https://medium.com/feed/tag/llm"
+min_score = 8
+
+[[source]]
+name = "Medium: AI agents"
+url = "https://medium.com/feed/tag/ai-agents"
+min_score = 8
+
+[[source]]
+name = "Dev.to AI"
+url = "https://dev.to/feed/tag/ai"
+min_score = 8
+
+[[source]]
+name = "Product Hunt"
+url = "https://www.producthunt.com/feed"
+min_score = 7
+
+[[source]]
+name = "Hacker News: AI"
+url = "https://hnrss.org/newest?q=LLM+OR+Claude+OR+GPT+OR+agents&points=50"
+
+[[source]]
+name = "Hacker News: top"
+url = "https://hnrss.org/newest?points=200"
+min_score = 7
+
+[[source]]
+name = "Lobsters AI"
+url = "https://lobste.rs/t/ai.rss"
+
+[[source]]
+name = "Cloudflare"
+url = "https://blog.cloudflare.com/rss/"
+
+[[source]]
+name = "Netflix Tech Blog"
+url = "https://netflixtechblog.com/feed"
+
+[[source]]
+name = "Martin Fowler"
+url = "https://martinfowler.com/feed.atom"
+
+[[source]]
+name = "InfoQ"
+url = "https://feed.infoq.com/"
+min_score = 7
+
+[[source]]
+name = "Pragmatic Engineer"
+url = "https://newsletter.pragmaticengineer.com/feed"
