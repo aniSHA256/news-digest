@@ -3,6 +3,7 @@ import calendar
 import hashlib
 import html
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
@@ -16,13 +17,27 @@ from .config import MAX_AGE_DAYS, Source
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; tech-news-digest/1.0)"}
 MAX_BYTES = 8_000_000
 MAX_NEW_PAGES = 15
+RETRY_SECONDS = 5
 EXCERPT_CHARS = 400
 TRACKING = re.compile(r"^(utm_.*|fbclid|gclid|ref|ref_src|source|cmpid|mc_cid|mc_eid)$")
 
 
 def fetch(url: str, timeout: int = 20) -> bytes:
+    """Download a page, trying once more after a server or connection error."""
     if urlsplit(url).scheme not in ("http", "https"):
         raise ValueError(f"unsupported link: {url}")
+    try:
+        return _download(url, timeout)
+    except requests.HTTPError as e:
+        if e.response.status_code < 500:
+            raise
+    except (requests.ConnectionError, requests.Timeout):
+        pass
+    time.sleep(RETRY_SECONDS)
+    return _download(url, timeout)
+
+
+def _download(url: str, timeout: int) -> bytes:
     with requests.get(url, headers=HEADERS, timeout=timeout, stream=True) as r:
         r.raise_for_status()
         body = b""

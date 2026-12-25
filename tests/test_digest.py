@@ -1,6 +1,7 @@
 import json
 import re
 from datetime import datetime, timedelta, timezone
+from types import SimpleNamespace
 
 import anthropic
 import httpx2
@@ -72,6 +73,27 @@ def test_page_source_reads_new_articles_once(monkeypatch):
 def test_fetch_rejects_other_schemes():
     with pytest.raises(ValueError):
         collect.fetch("file:///etc/passwd")
+
+
+def test_fetch_retries_server_errors_once_but_not_missing_pages(monkeypatch):
+    monkeypatch.setattr(collect.time, "sleep", lambda s: None)
+    calls = []
+
+    def respond(status):
+        def download(url, timeout):
+            calls.append(status)
+            if status == 200 or (status == 502 and len(calls) > 1):
+                return b"ok"
+            raise collect.requests.HTTPError(response=SimpleNamespace(status_code=status))
+        return download
+
+    monkeypatch.setattr(collect, "_download", respond(502))
+    assert collect.fetch("https://a.com") == b"ok" and len(calls) == 2
+    calls.clear()
+    monkeypatch.setattr(collect, "_download", respond(404))
+    with pytest.raises(collect.requests.HTTPError):
+        collect.fetch("https://a.com")
+    assert len(calls) == 1
 
 
 def test_similar_titles_merge_and_different_ones_do_not():

@@ -38,6 +38,8 @@ def write_digest(items: list[dict], sources: list) -> list[dict]:
         print(f"warning: scoring the newest {MAX_CANDIDATES} of {len(newest)} items")
     scored = llm.score(client, dedupe(newest[:MAX_CANDIDATES]), PROFILE_FILE.read_text(), usage)
     chosen = choose(scored, {s.name: s.min_score for s in sources})
+    for item in chosen:
+        print(f"  {item['score']:>2} {item['section']:<11} [{item['source']}] {item['title']}")
     texts = article.read_all(chosen)
     for item in chosen:
         item["excerpt_only"] = not texts[item["id"]]
