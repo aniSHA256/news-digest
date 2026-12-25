@@ -10,7 +10,7 @@ import pytest
 from digest import __main__ as cli
 from digest import collect, feedback, llm, mail, store, telegram
 from digest.config import MAX_ITEMS, SECTIONS, Source, load_sources
-from digest.select import choose, dedupe
+from digest.select import choose, dedupe, leftover
 
 NOW = datetime(2026, 12, 25, 3, 0, tzinfo=timezone.utc)
 
@@ -210,7 +210,7 @@ def test_run_sends_once_and_keeps_items_when_sending_fails(monkeypatch, tmp_path
     path, sent = tmp_path / "state.json", []
     monkeypatch.setattr(cli, "STATE_FILE", path)
     monkeypatch.setattr(cli.collect, "collect", lambda s, state, now: ([item(1)], {}) if not path.exists() else ([], {}))
-    monkeypatch.setattr(cli, "write_digest", lambda state, s: [{**i, "section": "tools", "summary": "s"} for i in state["pending"]])
+    monkeypatch.setattr(cli, "write_digest", lambda state, s: ([{**i, "section": "tools", "summary": "s"} for i in state["pending"]], []))
     monkeypatch.setattr(cli, "is_due", lambda now, last: last is None)
     monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "t")
     monkeypatch.setenv("TELEGRAM_CHAT_ID", "1")
@@ -316,3 +316,39 @@ def test_email_errors_do_not_reveal_the_address(monkeypatch):
     with pytest.raises(RuntimeError) as e:
         mail.send("me@example.com", "pw", mail.build([], NOW, "me@example.com"))
     assert "example.com" not in str(e.value)
+
+
+def test_rest_lists_every_unpicked_story_within_telegram_limits():
+    items = [item(n, title=f"<T{n}> " + "x" * 90, section=list(SECTIONS)[n % 6], score=n % 7) for n in range(200)]
+    del items[0]["section"], items[0]["score"]  # one that was never scored
+    messages = telegram.build_rest(items)
+    text = "\n".join(m["text"] for m in messages)
+    assert all(text.count(f'href="https://x.com/{n}"') == 1 for n in range(200))
+    for m in messages:
+        visible = re.sub(r"<[^>]+>", "", m["text"])
+        assert len(visible) <= 4096 and m["text"].count("<a ") + m["text"].count("<b>") <= 100
+        assert m["disable_notification"] and "reply_markup" not in m
+    assert telegram.build_rest([]) == []
+
+
+def test_picks_and_rest_cover_everything_with_no_extra_claude_calls(monkeypatch):
+    calls = []
+
+    def handler(body, request):
+        calls.append(body["model"])
+        if "haiku" in body["model"]:
+            rows = [{"id": i["id"], "score": 9 if i["id"] in "12" else 2, "section": "tools",
+                     "story": "same" if i["id"] in "12" else i["id"]}
+                    for i in json.loads(body["messages"][0]["content"]) if i["id"] != "5"]
+            return 200, ("end_turn", json.dumps({"items": rows}))
+        return 200, ("end_turn", json.dumps({"summary": "ok", "why_it_matters": "y"}))
+
+    client = claude(handler)
+    monkeypatch.setattr(cli.anthropic, "Anthropic", lambda: client)
+    monkeypatch.setattr(cli.article, "read_all", lambda items: {i["id"]: "text" for i in items})
+    state = store.load(store.Path("/nonexistent"))
+    state["pending"] = [item(n) for n in range(1, 6)]
+    picks, rest = cli.write_digest(state, [])
+    assert [i["id"] for i in picks] == ["1"]
+    assert sorted(i["id"] for i in rest) == ["3", "4", "5"]  # 2 is linked from story 1
+    assert calls == ["claude-haiku-5-5", "claude-sonnet-5-6"]  # one scoring call, one summary

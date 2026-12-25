@@ -15,7 +15,7 @@ from . import article, collect, feedback, llm, mail, store, telegram
 from .config import (
     MAX_AGE_DAYS, MAX_CANDIDATES, PROFILE_FILE, SEND_AFTER, STATE_FILE, TIMEZONE, load_sources,
 )
-from .select import choose, dedupe
+from .select import choose, dedupe, leftover
 
 
 def is_due(now: datetime, last_sent: str | None) -> bool:
@@ -31,15 +31,17 @@ def add_pending(state: dict, items: list[dict], now: datetime) -> None:
     state["pending"] = [i for i in state["pending"] + items if i["found"] >= cutoff]
 
 
-def write_digest(state: dict, sources: list) -> list[dict]:
+def write_digest(state: dict, sources: list) -> tuple[list[dict], list[dict]]:
+    """Return the summarised picks and everything else, which costs no extra tokens."""
     items = state["pending"]
     client, usage = anthropic.Anthropic(), llm.Usage()
     newest = sorted(items, key=lambda i: i["published"] or i["found"], reverse=True)
-    if len(newest) > MAX_CANDIDATES:
-        print(f"warning: scoring the newest {MAX_CANDIDATES} of {len(newest)} items")
-    scored = llm.score(client, dedupe(newest[:MAX_CANDIDATES]), PROFILE_FILE.read_text(), usage,
+    stories = dedupe(newest)
+    scored = llm.score(client, stories[:MAX_CANDIDATES], PROFILE_FILE.read_text(), usage,
                        feedback.guidance(state))
     chosen = choose(scored, {s.name: s.min_score for s in sources})
+    scored_ids = {i["id"] for i in scored}
+    rest = leftover(scored + [i for i in stories if i["id"] not in scored_ids], chosen)
     for item in chosen:
         print(f"  {item['score']:>2} {item['section']:<11} [{item['source']}] {item['title']}")
     texts = article.read_all(chosen)
@@ -49,7 +51,7 @@ def write_digest(state: dict, sources: list) -> list[dict]:
     print(f"scored {len(scored)}, chose {len(chosen)}. Tokens: {usage}")
     if written and all(i.get("unsummarised") for i in written):
         raise RuntimeError("every summary failed")
-    return written
+    return written, rest
 
 
 def main() -> None:
@@ -72,7 +74,8 @@ def main() -> None:
 
     if args.command == "preview":
         if args.write:
-            messages = telegram.build(write_digest(state, sources), now.astimezone(TIMEZONE))
+            picks, rest = write_digest(state, sources)
+            messages = telegram.build(picks, now.astimezone(TIMEZONE)) + telegram.build_rest(rest)
             print("\n\n=====\n\n".join(m["text"] for m in messages))
         else:
             for i in dedupe(state["pending"]):
@@ -93,7 +96,7 @@ def main() -> None:
     if not (args.force or is_due(now, state["last_sent"])):
         print("digest not due")
         return
-    digest = write_digest(state, sources) if state["pending"] else []
+    digest, rest = write_digest(state, sources) if state["pending"] else ([], [])
     local = now.astimezone(TIMEZONE)
     if digest:
         telegram.send(token, chat_id, telegram.build(digest, local))
@@ -102,9 +105,12 @@ def main() -> None:
     state["last_sent"] = local.date().isoformat()
     state["pending"] = []
     feedback.remember(state, digest, now)
-    # Saved before the email, so an email problem can't cause a second Telegram digest.
+    # Saved here so a problem with the extra links or email can't send the picks twice.
     store.save(STATE_FILE, state, now)
     print(f"sent {len(digest)} stories to Telegram")
+    if rest:
+        telegram.send(token, chat_id, telegram.build_rest(rest))
+        print(f"sent {len(rest)} other links")
 
     address, password = os.environ.get("GMAIL_ADDRESS"), os.environ.get("GMAIL_APP_PASSWORD")
     if digest and address and password:

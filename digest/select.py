@@ -31,6 +31,12 @@ def dedupe(items: list[dict]) -> list[dict]:
     return out
 
 
+def leftover(items: list[dict], picked: list[dict]) -> list[dict]:
+    """Items that are neither picked nor linked from a picked story."""
+    shown = {i["url"] for i in picked} | {a["url"] for i in picked for a in i.get("also", [])}
+    return [i for i in items if i["url"] not in shown]
+
+
 def choose(scored: list[dict], min_scores: dict[str, int]) -> list[dict]:
     """Best items first, one per story, with a cap per source."""
     picked, stories, per_source = [], {}, {}

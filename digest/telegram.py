@@ -8,6 +8,7 @@ import requests
 from .config import SECTIONS
 
 LIMIT = 4000  # Telegram allows 4096 characters per message
+MAX_LINKS = 60  # and 100 formatted parts, such as links, per message
 
 
 def entry(item: dict) -> str:
@@ -70,6 +71,30 @@ def build(items: list[dict], today: datetime) -> list[dict]:
             text = f"{text}\n\n{block}"
         numbered.append((n, item))
     return messages + [{"text": text, "reply_markup": keyboard(numbered)}]
+
+
+def build_rest(items: list[dict]) -> list[dict]:
+    """List the stories that were not picked as plain links, best first, without buttons."""
+    lines = []
+    for section, title in [*SECTIONS.items(), (None, "Not scored")]:
+        rows = sorted((i for i in items if i.get("section") == section), key=lambda i: -i.get("score", 0))
+        for n, item in enumerate(rows):
+            name, source = item["title"][:150], item["source"]
+            line = f'• <a href="{escape(item["url"])}">{escape(name)}</a> · {escape(source)}'
+            size = len(name) + len(source) + 6
+            if n == 0:
+                line = f"\n<b>{escape(title)}</b>\n{line}"
+                size += len(title) + 2
+            lines.append((line, size))
+    messages, text, length, links = [], f"<b>Everything else today</b> · {len(items)} links", 50, 0
+    for line, size in lines:
+        # Telegram counts the visible text, so link addresses are left out of the length.
+        if links and (length + size > LIMIT - 200 or links >= MAX_LINKS):
+            messages.append(text)
+            text, length, links = line.lstrip("\n"), size, 1
+        else:
+            text, length, links = f"{text}\n{line}", length + size, links + 1
+    return [{"text": t, "disable_notification": True} for t in messages + [text]] if items else []
 
 
 def call(token: str, method: str, **params):

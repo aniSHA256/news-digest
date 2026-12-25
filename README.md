@@ -9,7 +9,7 @@ Collects AI and software engineering news from 30+ sources, picks what is worth 
 3. **Score**: Claude Haiku 5.5 rates each item against `profile.md` and assigns a section.
 4. **Read**: fetch the full text of up to 15 chosen articles, falling back to the feed preview.
 5. **Summarise**: Claude Sonnet 5.6 writes two or three sentences and why it matters.
-6. **Send**: deliver to Telegram and, if set up, Gmail at about 8 AM IST.
+6. **Send**: deliver to Telegram and, if set up, Gmail at about 8 AM IST. Telegram also gets every story that wasn't picked, as plain links with no summaries, so they cost no extra tokens.
 7. **Learn**: 👍/👎 buttons on Telegram are read on every run, and recent votes guide the next day's scoring.
 
 Links always come from the source feed, never from the model. A source, article or summary that fails doesn't stop the rest.
