@@ -1,14 +1,17 @@
-"""Store the three keys as GitHub Actions secrets. Run from the project folder:
+"""Store the keys as GitHub Actions secrets. Run from the project folder:
 
-    .venv/bin/python scripts/setup_secrets.py [owner/repo]
+    .venv/bin/python scripts/setup_secrets.py [owner/repo]           Claude and Telegram
+    .venv/bin/python scripts/setup_secrets.py [owner/repo] --email   Gmail (optional)
 
 Keys are typed into a hidden prompt, checked, and handed straight to `gh`.
 They are not printed or written to disk.
 """
 import shutil
+import smtplib
 import subprocess
 import sys
 import time
+from email.message import EmailMessage
 from getpass import getpass
 from pathlib import Path
 
@@ -31,8 +34,9 @@ def telegram(token: str, method: str, **params) -> dict:
 
 
 def repo_name() -> str:
-    if len(sys.argv) > 1:
-        return sys.argv[1]
+    named = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if named:
+        return named[0]
     r = subprocess.run([GH, "repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner"],
                        cwd=ROOT, capture_output=True, text=True)
     if r.returncode:
@@ -60,8 +64,33 @@ def find_chat(token: str, wait_seconds: int = 600) -> int:
     sys.exit("No message arrived in 10 minutes. Run this again when you are ready.")
 
 
+def set_up_email(repo: str) -> None:
+    address = input("Gmail address to send the digest from and to: ").strip()
+    if input(f"Use {address}? [y/n] ").strip().lower() != "y":
+        sys.exit("Stopped. Run this again with the right address.")
+    # Google shows the password in groups separated by spaces.
+    password = "".join(getpass("Gmail app password (16 letters, hidden): ").split())
+    message = EmailMessage()
+    message["Subject"] = "Your tech news digest will arrive here"
+    message["From"] = message["To"] = address
+    message.set_content("Email delivery is set up. The next daily digest will come here as well as Telegram.")
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as smtp:
+            smtp.login(address, password)
+            smtp.send_message(message)
+    except (smtplib.SMTPAuthenticationError, UnicodeEncodeError):
+        sys.exit("Gmail rejected that. Use an app password, not your normal password, and check the address.")
+    except (OSError, smtplib.SMTPException) as e:
+        sys.exit(f"Could not send through Gmail ({type(e).__name__}). Try again in a minute.")
+    save(repo, "GMAIL_ADDRESS", address)
+    save(repo, "GMAIL_APP_PASSWORD", password)
+    print("\nDone. A test email is on its way and both Gmail secrets are saved.")
+
+
 def main() -> None:
     repo = repo_name()
+    if "--email" in sys.argv:
+        return set_up_email(repo)
     print(f"Saving keys to {repo}. Nothing you paste will be shown.\n")
 
     key = getpass("Claude API key: ").strip()

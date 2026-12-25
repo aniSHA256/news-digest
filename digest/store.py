@@ -7,7 +7,8 @@ SEEN_DAYS = 45
 
 
 def load(path: Path) -> dict:
-    state = {"seen": {}, "pending": [], "last_sent": None, "source_errors": {}}
+    state = {"seen": {}, "pending": [], "last_sent": None, "source_errors": {},
+             "sent": {}, "feedback": {}, "telegram_offset": 0}
     if path.exists():
         state.update(json.loads(path.read_text()))
     return state

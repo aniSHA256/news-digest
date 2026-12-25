@@ -8,7 +8,7 @@ import httpx2
 import pytest
 
 from digest import __main__ as cli
-from digest import collect, llm, store, telegram
+from digest import collect, feedback, llm, mail, store, telegram
 from digest.config import MAX_ITEMS, SECTIONS, Source, load_sources
 from digest.select import choose, dedupe
 
@@ -139,11 +139,11 @@ def test_state_round_trip_prunes_old_entries(tmp_path):
 def test_messages_are_escaped_split_and_complete():
     items = [item(n, title=f"<b>T{n}</b> & co", section=list(SECTIONS)[n % 6], summary="s" * 700, why="w") for n in range(15)]
     messages = telegram.build(items, NOW)
-    assert len(messages) > 1 and all(len(m) <= 4096 for m in messages)
-    text = "".join(messages)
+    assert len(messages) > 1 and all(len(m["text"]) <= 4096 for m in messages)
+    text = "".join(m["text"] for m in messages)
     assert "&lt;b&gt;T3&lt;/b&gt; &amp; co" in text
     assert all(text.count(f'href="https://x.com/{n}"') == 1 for n in range(15))
-    for m in messages:
+    for m in (m["text"] for m in messages):
         for tag in ("b", "i", "a"):
             assert len(re.findall(rf"<{tag}[ >]", m)) == m.count(f"</{tag}>")
 
@@ -154,7 +154,7 @@ def test_telegram_failure_does_not_reveal_the_token(monkeypatch):
 
     monkeypatch.setattr(telegram.requests, "post", fail)
     with pytest.raises(RuntimeError) as e:
-        telegram.send("SECRET", "1", ["hi"])
+        telegram.send("SECRET", "1", [{"text": "hi"}])
     assert "SECRET" not in str(e.value) and e.value.__suppress_context__
 
 
@@ -210,11 +210,21 @@ def test_run_sends_once_and_keeps_items_when_sending_fails(monkeypatch, tmp_path
     path, sent = tmp_path / "state.json", []
     monkeypatch.setattr(cli, "STATE_FILE", path)
     monkeypatch.setattr(cli.collect, "collect", lambda s, state, now: ([item(1)], {}) if not path.exists() else ([], {}))
-    monkeypatch.setattr(cli, "write_digest", lambda items, s: [{**i, "section": "tools", "summary": "s"} for i in items])
+    monkeypatch.setattr(cli, "write_digest", lambda state, s: [{**i, "section": "tools", "summary": "s"} for i in state["pending"]])
     monkeypatch.setattr(cli, "is_due", lambda now, last: last is None)
     monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "t")
     monkeypatch.setenv("TELEGRAM_CHAT_ID", "1")
     monkeypatch.setattr("sys.argv", ["digest", "run"])
+    monkeypatch.setattr(cli.feedback, "collect", lambda *a: 0)
+    monkeypatch.setenv("GMAIL_ADDRESS", "me@example.com")
+    monkeypatch.setenv("GMAIL_APP_PASSWORD", "p")
+    mailed = []
+
+    def mail_fails(*a):
+        mailed.append(a)
+        raise RuntimeError("mail down")
+
+    monkeypatch.setattr(cli.mail, "send", mail_fails)
 
     def fail(*a):
         raise RuntimeError("down")
@@ -225,6 +235,84 @@ def test_run_sends_once_and_keeps_items_when_sending_fails(monkeypatch, tmp_path
     assert len(store.load(path)["pending"]) == 1 and store.load(path)["last_sent"] is None
 
     monkeypatch.setattr(cli.telegram, "send", lambda t, c, m: sent.append(m))
-    cli.main()
-    cli.main()
-    assert len(sent) == 1 and store.load(path)["pending"] == []
+    with pytest.raises(RuntimeError, match="mail down"):
+        cli.main()
+    cli.main()  # an email failure must not send Telegram twice
+    assert len(sent) == 1 and len(mailed) == 1 and store.load(path)["pending"] == []
+    assert list(store.load(path)["sent"]) == ["1"]
+
+
+def test_buttons_match_the_numbered_stories():
+    items = [item(n, section=list(SECTIONS)[n % 6], summary="s" * 700) for n in range(15)]
+    seen = 0
+    for m in telegram.build(items, NOW):
+        buttons = [b for row in m["reply_markup"]["inline_keyboard"] for b in row]
+        for up, down in zip(buttons[::2], buttons[1::2]):
+            seen += 1
+            n, item_id = up["text"].split()[0], up["callback_data"].removeprefix("up:")
+            assert n == str(seen) and down["callback_data"] == f"down:{item_id}"
+            assert f'<b>{n}.</b> <b><a href="https://x.com/{item_id}">' in m["text"]
+    assert seen == 15
+
+
+def test_votes_are_recorded_only_from_the_owner(monkeypatch):
+    markup = telegram.keyboard([(1, item("a")), (2, item("b"))])
+
+    def tap(update_id, data, chat):
+        return {"update_id": update_id, "callback_query": {
+            "data": data, "message": {"message_id": 5, "chat": {"id": chat}, "reply_markup": markup}}}
+
+    batches = iter([[tap(1, "up:a", 7), tap(2, "down:b", 999), {"update_id": 3, "message": {"chat": {"id": 7}}}],
+                    [tap(4, "down:a", 7), tap(5, "up:unknown", 7), tap(6, "junk", 7)], []])
+    edits = []
+
+    def call(token, method, **params):
+        if method == "getUpdates":
+            return next(batches)
+        edits.append(params)
+
+    monkeypatch.setattr(telegram, "call", call)
+    state = store.load(store.Path("/nonexistent"))
+    feedback.remember(state, [item("a", title="Story A"), item("b")], NOW)
+    assert feedback.collect(state, "t", "7", NOW) == 2
+    assert state["telegram_offset"] == 7
+    assert {k: v["vote"] for k, v in state["feedback"].items()} == {"a": "down"}
+    texts = [b["text"] for b in edits[0]["reply_markup"]["inline_keyboard"][0]]
+    assert len(edits) == 1 and texts == ["1 👍", "1 👎 ✅", "2 👍", "2 👎"]
+    assert "- Story A (S)" in feedback.guidance(state).split("Disliked:")[1]
+
+
+def test_votes_reach_the_scoring_prompt():
+    seen = []
+
+    def handler(body, request):
+        seen.append(body["system"])
+        return 200, ("end_turn", json.dumps({"items": [{"id": "1", "score": 7, "section": "tools", "story": "a"}]}))
+
+    assert feedback.guidance({"feedback": {}}) == ""
+    llm.score(claude(handler), [item(1)], "p", llm.Usage(), "VOTES")
+    assert "VOTES" in seen[0]
+
+
+def test_email_is_escaped_and_has_every_link():
+    items = [item(n, title=f"<i>T{n}</i>", section="tools", summary="s", why="w") for n in range(15)]
+    message = mail.build(items, NOW, "me@example.com")
+    html = message.get_body(("html",)).get_content()
+    text = message.get_body(("plain",)).get_content()
+    assert "15 stories" in message["Subject"] and "<i>" not in html
+    assert all(f'href="https://x.com/{n}"' in html and f"https://x.com/{n}\n" in text for n in range(15))
+
+
+def test_email_errors_do_not_reveal_the_address(monkeypatch):
+    class Smtp:
+        def __init__(self, *a, **k): pass
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+        def login(self, *a): pass
+        def send_message(self, m): raise mail.smtplib.SMTPRecipientsRefused({"me@example.com": (550, b"no")})
+
+    monkeypatch.setattr(mail.smtplib, "SMTP_SSL", Smtp)
+    monkeypatch.setattr(mail.time, "sleep", lambda s: None)
+    with pytest.raises(RuntimeError) as e:
+        mail.send("me@example.com", "pw", mail.build([], NOW, "me@example.com"))
+    assert "example.com" not in str(e.value)
