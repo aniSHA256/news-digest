@@ -1,16 +1,21 @@
 {
  "seen": {
   "0036a4cd2f87b661": "2026-12-26",
+  "0050385233be1184": "2026-12-28",
   "00faca7ba89db74f": "2026-12-25",
   "01116acc2209a8be": "2026-12-27",
   "013ccc9c58c5d15d": "2026-12-25",
   "01480dd8c5c90aed": "2026-12-25",
   "025b4467148bc076": "2026-12-25",
   "027bdd7959c93a50": "2026-12-25",
+  "02b52cdff331970f": "2026-12-28",
+  "02c099f3a857ed34": "2026-12-28",
   "02c7fc7579966ace": "2026-12-25",
   "02fa641fd3274915": "2026-12-25",
   "0355866f9c605ad2": "2026-12-25",
+  "039879651014b23d": "2026-12-28",
   "039a424ebbf6c784": "2026-12-25",
+  "0433fcfe08bb892e": "2026-12-28",
   "045dc499f5f7a41e": "2026-12-25",
   "04ce15073e9d0d1c": "2026-12-27",
   "05409201a53901a4": "2026-12-25",
@@ -25,6 +30,7 @@
   "07267f5c3de51275": "2026-12-25",
   "0754f2e51db82b64": "2026-12-25",
   "07571682849aec36": "2026-12-27",
+  "0819dc50f2166b04": "2026-12-28",
   "083930b42ed51029": "2026-12-25",
   "08da0c49eb4c647f": "2026-12-25",
   "092be75e266f49fe": "2026-12-27",
@@ -35,11 +41,14 @@
   "0a1fc117f24c167b": "2026-12-25",
   "0a9a1e18b1ab9077": "2026-12-25",
   "0a9aaf2ac4e3bf28": "2026-12-25",
+  "0afe63ad7d81e94d": "2026-12-28",
   "0b172294de889bf8": "2026-12-25",
   "0b208580b6fc0e5b": "2026-12-25",
   "0b59e0e98953897e": "2026-12-27",
   "0b68236e80aebe4a": "2026-12-27",
+  "0b78f4bc89373e6b": "2026-12-28",
   "0ba34080d0c14d7f": "2026-12-26",
+  "0c77db7e00173ea1": "2026-12-28",
   "0cae772328f3fded": "2026-12-27",
   "0cd943f5bd3ac9c7": "2026-12-26",
   "0dfbdee7abeec53a": "2026-12-27",
@@ -56,13 +65,17 @@
   "1282016e4bbc3c9d": "2026-12-25",
   "129edf60af1b2f0c": "2026-12-25",
   "1306359117fd6690": "2026-12-26",
+  "131eaa2834832c4b": "2026-12-28",
   "13909fad63546191": "2026-12-26",
   "13a61a5a2c215821": "2026-12-27",
   "14c60082cbaa7aab": "2026-12-25",
+  "14d5ab91015e9849": "2026-12-28",
+  "14d8adf8022fb9b5": "2026-12-28",
   "151c5662cb89ccae": "2026-12-25",
   "15e2b5ee6b3c3216": "2026-12-25",
   "16aacb00469ddbab": "2026-12-25",
   "170b6865122528b4": "2026-12-27",
+  "171499e985fcad67": "2026-12-28",
   "175a2176cd3a62b2": "2026-12-27",
   "17d360c61b3d6cc0": "2026-12-25",
   "18692e99df2def9c": "2026-12-25",
@@ -82,6 +95,7 @@
   "1ccd7ec69f24ced4": "2026-12-26",
   "1cd30151f1d1c008": "2026-12-25",
   "1d61204fca10804c": "2026-12-26",
+  "1d63255322dc9a2c": "2026-12-28",
   "1d707e017953084b": "2026-12-26",
   "1e1198ac555ce184": "2026-12-26",
   "1ec223d5f8132c92": "2026-12-25",
@@ -101,6 +115,7 @@
   "213c37a0ee12ef63": "2026-12-25",
   "215801e5e87d8f54": "2026-12-25",
   "215a7b34bcb04c18": "2026-12-26",
+  "21beaab2632823d6": "2026-12-28",
   "22166b78296a04a4": "2026-12-25",
   "2232697c76aba7c2": "2026-12-27",
   "229ddce204b3308b": "2026-12-27",
@@ -112,10 +127,12 @@
   "244210d4ae628d87": "2026-12-25",
   "2445a5cff080e3b4": "2026-12-25",
   "24e374ba0c70a464": "2026-12-27",
+  "25dc11a2a8b13b73": "2026-12-28",
   "26264bf69e6b489b": "2026-12-26",
   "268ba3ea4a1968ec": "2026-12-27",
   "26ee3971a582bf24": "2026-12-25",
   "27356c06ef2a0a14": "2026-12-25",
+  "278eaaf954c2ca6c": "2026-12-28",
   "279dceba2ddb3c8e": "2026-12-25",
   "27f931acf1e1ce10": "2026-12-25",
   "28274000f7386330": "2026-12-25",
@@ -128,6 +145,7 @@
   "2b80dd6ae37c8355": "2026-12-25",
   "2b8ea35c0af3e292": "2026-12-26",
   "2bdb436b3216a7ba": "2026-12-26",
+  "2c0cdcbacfd46443": "2026-12-28",
   "2c688b2b8e26bf00": "2026-12-25",
   "2d0eac7176bc7431": "2026-12-25",
   "2d4246f58905a197": "2026-12-26",
@@ -135,6 +153,8 @@
   "2d942e00e86a608c": "2026-12-27",
   "2dcee3b44bd99545": "2026-12-25",
   "2e3835d55097e5ef": "2026-12-25",
+  "2e4cf910d8bfa612": "2026-12-28",
+  "2e5be07e374bf2d2": "2026-12-28",
   "2e7c4a36bdf75caf": "2026-12-27",
   "2ec826b4277516d7": "2026-12-26",
   "2f8ee2ca18fc666d": "2026-12-25",
@@ -179,6 +199,7 @@
   "3f812d34f6463539": "2026-12-25",
   "40d1db600102c760": "2026-12-27",
   "40ef305e91f8b32a": "2026-12-25",
+  "4151e03a35216935": "2026-12-28",
   "417a5064d639ce5e": "2026-12-26",
   "421e19d45274f138": "2026-12-27",
   "42899aa45af802f0": "2026-12-25",
@@ -196,6 +217,7 @@
   "46d311444fba4405": "2026-12-27",
   "46feab2b86e0ca48": "2026-12-26",
   "478e632414a0d5e7": "2026-12-25",
+  "47c27ed77af2a71d": "2026-12-28",
   "47e430042c6e5c05": "2026-12-25",
   "480d0272c25d9020": "2026-12-25",
   "483e7713cedc1dec": "2026-12-25",
@@ -204,7 +226,9 @@
   "497255a75affc0a0": "2026-12-25",
   "497432ace3fd16cd": "2026-12-25",
   "4974daf21cbb8a85": "2026-12-26",
+  "49deb3dce5d4ead3": "2026-12-28",
   "4ad9349d1a13f04f": "2026-12-27",
+  "4ae960251ebd7035": "2026-12-28",
   "4b4a65a4363f6a03": "2026-12-27",
   "4b57d2137e51f9a8": "2026-12-26",
   "4b784363d14332dd": "2026-12-25",
@@ -213,8 +237,10 @@
   "4c27bbf53bf4a0cf": "2026-12-25",
   "4cc36b5368c022cf": "2026-12-25",
   "4d7c00ec25e09d05": "2026-12-25",
+  "4d992d83dca25a04": "2026-12-28",
   "4d9ae863fb7d11f2": "2026-12-27",
   "4da0b292a4d11516": "2026-12-25",
+  "4e07710af2d53eb0": "2026-12-28",
   "4e298eccd576809c": "2026-12-25",
   "4e78262e4b45565d": "2026-12-26",
   "4ece22c0d96c2df7": "2026-12-27",
@@ -222,9 +248,12 @@
   "4fc05fee4a0e8f11": "2026-12-25",
   "4fce65906e203e8c": "2026-12-25",
   "4fe68b946cea3784": "2026-12-25",
+  "503da26bc1598a55": "2026-12-28",
+  "50541b397e4e0cc7": "2026-12-28",
   "50d1ccfaf8c97ba6": "2026-12-25",
   "51eeb1abce2549a2": "2026-12-25",
   "520ef25f01923b40": "2026-12-27",
+  "525204c82e51f4cf": "2026-12-28",
   "532e4bb1505ea673": "2026-12-25",
   "5350c04a801c8712": "2026-12-27",
   "5447544dddc4c94e": "2026-12-26",
@@ -261,6 +290,7 @@
   "5caaa8b97c4f1396": "2026-12-27",
   "5d4dc255f2b30b4a": "2026-12-27",
   "5dd73d53ae1df1c7": "2026-12-25",
+  "5de9aac01af6ca8c": "2026-12-28",
   "5e131edf8237c353": "2026-12-27",
   "5e52cfbee6846b74": "2026-12-27",
   "5e78ef4c46a07cd3": "2026-12-27",
@@ -290,6 +320,7 @@
   "67bc438b28c1caae": "2026-12-26",
   "681b1ea36e35154e": "2026-12-25",
   "6859ab461cc1ede0": "2026-12-25",
+  "68646ddc9ea5934d": "2026-12-28",
   "6884b4db1eaecf9b": "2026-12-27",
   "693086c6bd3fdbd0": "2026-12-26",
   "6931ba27bd1c85a8": "2026-12-26",
@@ -299,6 +330,7 @@
   "6ab517309dc0907e": "2026-12-26",
   "6abbd8f7de5226fa": "2026-12-27",
   "6b160b5730c814cb": "2026-12-26",
+  "6b3add97a3d1047e": "2026-12-28",
   "6c3311c17c476479": "2026-12-26",
   "6c47ca7a489dabd9": "2026-12-25",
   "6d24e5bd777b913c": "2026-12-27",
@@ -306,13 +338,16 @@
   "6d88f7e3103ff826": "2026-12-26",
   "6ddbaaa4773a19a6": "2026-12-26",
   "6e1b1c88e6197bf7": "2026-12-26",
+  "6e2ed5134c43a2ae": "2026-12-28",
   "6eab43f1c8436f14": "2026-12-26",
   "6ec63f361cf89a55": "2026-12-26",
   "6ef96829497379c1": "2026-12-26",
+  "6f613830d9079dd8": "2026-12-28",
   "6f7d20fb45ae775b": "2026-12-25",
   "6f873f9de870db81": "2026-12-25",
   "6f88b56a17073f01": "2026-12-25",
   "70566fdf9e643692": "2026-12-25",
+  "707a80cd50e573ab": "2026-12-28",
   "710628b06957dc57": "2026-12-26",
   "712433f953bb5969": "2026-12-25",
   "7129fc9ea9f2d0fc": "2026-12-25",
@@ -322,9 +357,11 @@
   "720d96fbb19bb4fd": "2026-12-25",
   "721ad0f9b317f2d5": "2026-12-27",
   "7279afa05d1ced80": "2026-12-25",
+  "7292557cf9b311a9": "2026-12-28",
   "72b931b5cd5788d2": "2026-12-25",
   "72c88f93fc196e3b": "2026-12-25",
   "731e6fdf5e9ed4d5": "2026-12-25",
+  "73271d3204722709": "2026-12-28",
   "732a641a7285e1fe": "2026-12-25",
   "734a4767d691ce9e": "2026-12-25",
   "73594a54dbfbf861": "2026-12-25",
@@ -362,7 +399,9 @@
   "7b2e620367c841c1": "2026-12-25",
   "7be01756a9fee63e": "2026-12-25",
   "7c555f8da4b4d2bf": "2026-12-25",
+  "7c5937bef1523908": "2026-12-28",
   "7ca73ab1f1ddc799": "2026-12-25",
+  "7cb1eddcac93846c": "2026-12-28",
   "7ccb6548f631441b": "2026-12-27",
   "7cced8e7676edb66": "2026-12-26",
   "7cd36b88aa927724": "2026-12-26",
@@ -377,7 +416,9 @@
   "7e718f0a1fe44111": "2026-12-25",
   "7eada7623cd21936": "2026-12-25",
   "7f17f5cf5d766040": "2026-12-26",
+  "7f82d5e185637dea": "2026-12-28",
   "7fb5ca1ab2c20e38": "2026-12-25",
+  "7fc5ed559ad86450": "2026-12-28",
   "7ff77b290782205c": "2026-12-25",
   "805f8655897d7a89": "2026-12-25",
   "80610425853d3ee6": "2026-12-25",
@@ -395,6 +436,7 @@
   "83d1c0fefceb195d": "2026-12-25",
   "841e354bf1800673": "2026-12-26",
   "849fa62d176d3e70": "2026-12-25",
+  "8516ec5a52cd82a0": "2026-12-28",
   "8589afe410e19973": "2026-12-26",
   "858cb665fb535199": "2026-12-26",
   "85df3230885f0823": "2026-12-25",
@@ -408,6 +450,7 @@
   "88c0ec7170c7dde3": "2026-12-25",
   "88f8175788e57e2f": "2026-12-25",
   "89a425336dead360": "2026-12-25",
+  "89be3c5ff8d1cbf5": "2026-12-28",
   "89da7d0972e0a653": "2026-12-25",
   "8a12872f8c4daa0b": "2026-12-25",
   "8a1956ca6b6e3fb9": "2026-12-25",
@@ -436,6 +479,7 @@
   "90d9ed12df16d487": "2026-12-25",
   "91136f29b5c6843a": "2026-12-26",
   "92282d7ef611ecd3": "2026-12-25",
+  "924e43b908032dd8": "2026-12-28",
   "92a4ff9eb4449dc4": "2026-12-27",
   "92aa463109a89639": "2026-12-26",
   "92d7c0f7a1828f68": "2026-12-25",
@@ -447,16 +491,21 @@
   "9491690c86867a26": "2026-12-25",
   "94a62ef023bb7012": "2026-12-26",
   "9515820cc82f4148": "2026-12-25",
+  "9555649bd2c5fdc1": "2026-12-28",
   "959df7dff31b0c24": "2026-12-25",
+  "95d6f66c9b62eb35": "2026-12-28",
   "96337ae9713c2789": "2026-12-26",
+  "970c5fb18424dfc9": "2026-12-28",
   "971bbefae1a2712b": "2026-12-27",
   "98a06e3c8f6ebcfb": "2026-12-25",
   "994704dec2d196bc": "2026-12-26",
   "996ec03bd18662d9": "2026-12-25",
+  "999f99d5ced70910": "2026-12-28",
   "99de0cb5ec07763f": "2026-12-25",
   "9a10a2679fa7ddf3": "2026-12-26",
   "9ab9eb74bd8df0d2": "2026-12-26",
   "9b3639ad9047a189": "2026-12-25",
+  "9b3c811a2866ce5f": "2026-12-28",
   "9b6b49b8ffabd2fe": "2026-12-25",
   "9b6ed4f06dbc3b9d": "2026-12-25",
   "9c247ece572a71f2": "2026-12-27",
@@ -501,6 +550,7 @@
   "a84835aea153b08f": "2026-12-25",
   "a990097791dbb5b8": "2026-12-25",
   "a99f29a4ca6fa13f": "2026-12-27",
+  "a9ad3daa52fb3d89": "2026-12-28",
   "ab8ec75a23ca4b10": "2026-12-26",
   "abab70231edbc5ee": "2026-12-25",
   "ac2d90199e1d3ceb": "2026-12-25",
@@ -511,6 +561,7 @@
   "adc1f1202e457731": "2026-12-25",
   "ae17bf1aa932a591": "2026-12-27",
   "ae1cace248643e92": "2026-12-25",
+  "ae447701b2d2e50e": "2026-12-28",
   "ae57257e2bb30293": "2026-12-27",
   "ae9c62e7612e783f": "2026-12-26",
   "aee5d0c9ea414cf6": "2026-12-27",
@@ -532,6 +583,7 @@
   "b2095819b847f395": "2026-12-25",
   "b20cf93186b145a2": "2026-12-27",
   "b291469a1282a88e": "2026-12-25",
+  "b2d610e834e899e3": "2026-12-28",
   "b36cb663b129e62c": "2026-12-27",
   "b38f58ecde03de41": "2026-12-26",
   "b3b2dd04649ffd7b": "2026-12-25",
@@ -542,10 +594,12 @@
   "b5536923b4bc6aba": "2026-12-25",
   "b572d9622a34c9a1": "2026-12-26",
   "b57b6c97b65d6cc9": "2026-12-27",
+  "b57e6b96b338218e": "2026-12-28",
   "b62e9a24f7dc98c0": "2026-12-25",
   "b67c71f9b4032140": "2026-12-25",
   "b6e2ced854052f9a": "2026-12-25",
   "b77056642d4d952d": "2026-12-25",
+  "b774ee2d6880b1e5": "2026-12-28",
   "b7864451e30a6b86": "2026-12-25",
   "b7fe257250438b2d": "2026-12-25",
   "b84a0cf59e903ec6": "2026-12-26",
@@ -612,6 +666,7 @@
   "c8a73374d98ff8e6": "2026-12-26",
   "c93b30132b9e8c34": "2026-12-26",
   "c9aa31e06e228cf1": "2026-12-27",
+  "c9d9a359885fc4b7": "2026-12-28",
   "c9f22e5e4bbca6d4": "2026-12-26",
   "ca45379a1b322fc1": "2026-12-25",
   "ca61d4da9a643be8": "2026-12-26",
@@ -637,6 +692,7 @@
   "d17f4d172ae69837": "2026-12-25",
   "d20a3bbef6208687": "2026-12-25",
   "d27dd552c1fcb928": "2026-12-27",
+  "d2e175cec116a918": "2026-12-28",
   "d2f944e5e77f39b2": "2026-12-25",
   "d3160240618845b3": "2026-12-25",
   "d35f14b9748f4fbf": "2026-12-27",
@@ -648,11 +704,13 @@
   "d52e4d4d6abdfb38": "2026-12-27",
   "d538c86db18ac2b8": "2026-12-25",
   "d5ad2a765f39c378": "2026-12-27",
+  "d5dc93982cb8f6db": "2026-12-28",
   "d6921b0e56925053": "2026-12-26",
   "d7128faaea9447e8": "2026-12-27",
   "d723e1a8481e3640": "2026-12-25",
   "d74bd5b396b1b7c9": "2026-12-25",
   "d757523bb9df2e0e": "2026-12-25",
+  "d7d3a821124ff42c": "2026-12-28",
   "d7e3bf7aff7602dc": "2026-12-25",
   "d8a835c25c2317e2": "2026-12-25",
   "d8aa0ed612132826": "2026-12-25",
@@ -663,8 +721,10 @@
   "da0a45e1908e4254": "2026-12-25",
   "da8d2ea074382676": "2026-12-25",
   "dacd20022fd5c64a": "2026-12-25",
+  "dafd3d28aeba8177": "2026-12-28",
   "db457172d69c458b": "2026-12-27",
   "db7fe9a9a2f68ee5": "2026-12-27",
+  "db97e3bd9c86ea39": "2026-12-28",
   "dbb0b3a50d411786": "2026-12-25",
   "dbf669a9db668a8f": "2026-12-25",
   "dc59bf216a61bd06": "2026-12-27",
@@ -672,6 +732,7 @@
   "dcfab5165131d7f7": "2026-12-25",
   "dd57b886de09dcad": "2026-12-25",
   "dd90b97eb44112e6": "2026-12-26",
+  "ddbbd8560aad93bb": "2026-12-28",
   "ddbf3fd1a3a8feac": "2026-12-25",
   "ddc342c3b6fe75b4": "2026-12-25",
   "dddb2af75e4c680e": "2026-12-25",
@@ -700,10 +761,12 @@
   "e43b06bbf18dba67": "2026-12-25",
   "e5349fc3c1bcb34a": "2026-12-25",
   "e54df94d0377a3a8": "2026-12-26",
+  "e5ea78bca7913cea": "2026-12-28",
   "e5f8123109e04c32": "2026-12-25",
   "e647b63c21c68083": "2026-12-26",
   "e6863c68dec46689": "2026-12-25",
   "e705b27fd0c58485": "2026-12-26",
+  "e77c9ef398c10984": "2026-12-28",
   "e7f59d44ab6ad600": "2026-12-25",
   "e8e4345d327f4221": "2026-12-25",
   "e93f7a91d7256477": "2026-12-25",
@@ -711,6 +774,8 @@
   "e979f2e8d8159abe": "2026-12-26",
   "e9ac3cae989f9bcd": "2026-12-26",
   "e9b588ca977d5487": "2026-12-25",
+  "e9b632fa9f24dcda": "2026-12-28",
+  "e9bdefcb70a093b3": "2026-12-28",
   "e9d89ab17d3337af": "2026-12-25",
   "ea276f9cd91af48d": "2026-12-25",
   "ea2cd26649047b9b": "2026-12-27",
@@ -730,10 +795,12 @@
   "ed39820080321f00": "2026-12-25",
   "ee3a5248286f8cb5": "2026-12-25",
   "ee44ed757b68cba6": "2026-12-27",
+  "effb0f84a9d63236": "2026-12-28",
   "f011602c1547aa5b": "2026-12-25",
   "f03b52810352e585": "2026-12-25",
   "f0c328eb76604085": "2026-12-26",
   "f0da93179263a7db": "2026-12-25",
+  "f0e67fc9c9e626c5": "2026-12-28",
   "f0ef7556730cc715": "2026-12-25",
   "f0f65d0fa9b239f8": "2026-12-26",
   "f1679b7425efdeb5": "2026-12-26",
@@ -741,6 +808,7 @@
   "f183b2f35de1753b": "2026-12-27",
   "f1f13a54c82eb3b4": "2026-12-25",
   "f1fb8bc6752ecbf2": "2026-12-25",
+  "f25e52a641760ea8": "2026-12-28",
   "f26934cf73687e0b": "2026-12-26",
   "f377aab574d48b47": "2026-12-25",
   "f3dee2d6ba806409": "2026-12-25",
@@ -800,1010 +868,10 @@
   "ff6632365ad04af4": "2026-12-25",
   "ffaf64dcf43d5d2a": "2026-12-25"
  },
- "pending": [
-  {
-   "id": "3167923ef6632e86",
-   "title": "Dedicated cryptanalysis safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "source": "Google DeepMind",
-   "published": "2026-12-27T14:50:31+00:00",
-   "excerpt": "",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "5959d05316812290",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-27T17:00:00+00:00",
-   "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "578db1382e2908ec",
-   "title": "Publishing Git repos with a static site generator",
-   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-   "source": "Simon Willison",
-   "published": "2026-12-27T12:25:25+00:00",
-   "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "f4e21ef4463ad2b8",
-   "title": "Endings and Beginnings",
-   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-   "source": "Simon Willison",
-   "published": "2026-12-27T11:54:04+00:00",
-   "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "b57b6c97b65d6cc9",
-   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-   "source": "Simon Willison",
-   "published": "2026-12-27T10:05:56+00:00",
-   "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "ad85525ba6c167e5",
-   "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
-   "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
-   "source": "Towards Data Science",
-   "published": "2026-12-27T12:24:00+00:00",
-   "excerpt": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through. The post Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox appeared first on Towards Data Science .",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "0b59e0e98953897e",
-   "title": "RL environments, explained with doodles",
-   "url": "https://medium.com/@lakshayne/rl-environments-explained-with-doodles-0a1b9402ffe9",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T18:37:29+00:00",
-   "excerpt": "An RL environment is a practice world for a model: it hands the model a task, lets it try, and scores the result. Run that millions of… Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "46d24fc060a54765",
-   "title": "DeepSeek 1214 Uncensored & GLM 5.4 Abliterated: Strict JSON Traps & Production LLM APIs",
-   "url": "https://medium.com/@symingtonwei/deepseek-1214-uncensored-glm-5-4-abliterated-strict-json-traps-production-llm-apis-f27c5af05b1e",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T18:24:47+00:00",
-   "excerpt": "Why new single-route uncensored variants break 6-stage JSON pipelines (3.09x cost), 112K cache math, and a 20-line curl audit. Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "01116acc2209a8be",
-   "title": "Subject: Before You Move the Assistant to Voice",
-   "url": "https://medium.com/@nagatomopedro05/subject-before-you-move-the-assistant-to-voice-04c560e6be4e",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T18:21:09+00:00",
-   "excerpt": "A letter to anyone about to move a text assistant onto a phone line. Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "9e052e7db9f60843",
-   "title": "Why I chose human curation over auto-extraction",
-   "url": "https://medium.com/@sleepti3ht/why-i-chose-human-curation-over-auto-extraction-3482353fd942",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T18:17:44+00:00",
-   "excerpt": "There is a specific grief in scrolling back through a long conversation and watching a decision you made an hour ago drown under twenty… Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "c4d02b9061b8254d",
-   "title": "A guardrail that blocks more isn’t always safer: testing LLM safety filters before you ship",
-   "url": "https://medium.com/@bangadpurva/a-guardrail-that-blocks-more-isnt-always-safer-testing-llm-safety-filters-before-you-ship-498753662e07",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T17:43:58+00:00",
-   "excerpt": "SafeGate scores a guardrail on safety, usability and speed at once, and the results surprised us. Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "8bfdf6cec9e9985e",
-   "title": "Upskilling with React, TypeScript & AI in 2027",
-   "url": "https://medium.com/@sahnunhm/upskilling-with-react-typescript-ai-in-2027-dd32ab17fac3",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T17:40:10+00:00",
-   "excerpt": "TL;DR Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "775414d2ca95db50",
-   "title": "Bash-Only Coding Agents Need One Guard: 48% of Stale Line-Number sed Edits Went Wrong and Exited 0",
-   "url": "https://arnab-k.medium.com/bash-only-coding-agents-need-one-guard-48-of-stale-line-number-sed-edits-went-wrong-and-exited-0-625b0174bc8d",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T17:36:01+00:00",
-   "excerpt": "Both of these commands fail to edit the file. Both report success: Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "3db84352eaf142f2",
-   "title": "Best AI Model 2027? GPT-6.3 Astra, Claude, and Gemini Compared",
-   "url": "https://medium.com/@mansi.more943/best-ai-model-2027-gpt-6-3-astra-claude-and-gemini-compared-e15a97ba8850",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T17:26:14+00:00",
-   "excerpt": "GPT-6.3 Astra vs Claude Fable 5.2 vs Gemini 4 on leaderboards, price and cost per task, and which AI model to use. Updated Dec 15, 2026. Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "eacdb3fc1a657123",
-   "title": "Fine-tuning DeepSeek V4.1 Flash for a small accounting firm",
-   "url": "https://medium.com/@toniilicdeveloper/fine-tuning-deepseek-v4-1-flash-for-a-small-accounting-firm-8ef3946c2bbd",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T17:11:16+00:00",
-   "excerpt": "Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "d8b9cd7ed8ce3203",
-   "title": "Stop Pasting Whole pytest Output Into Your LLM",
-   "url": "https://medium.com/@grokybotster/stop-pasting-whole-pytest-output-into-your-llm-e1829cb9bff6",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T17:05:50+00:00",
-   "excerpt": "My synthetic pytest -vv log was 73,324 characters, and the three failures that mattered fit in 29 lines. Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "cbd728646dd0eab1",
-   "title": "A Stop Switch Is Only Useful If It Reaches the Running Agent",
-   "url": "https://medium.com/@mudassir00seven/a-stop-switch-is-only-useful-if-it-reaches-the-running-agent-013cf6eadd6b",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:42:36+00:00",
-   "excerpt": "Copilot CLI 1.0.113 lets admins switch off Browser Use inside sessions that are already running. That is the easy half of stopping an… Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "8bb46c2cccf060c5",
-   "title": "What Does Your AI Agent Do When a Security Check Can’t Tell? Mine Was Ready to Say Yes.",
-   "url": "https://medium.com/@cortilliusmckinney/what-does-your-ai-agent-do-when-a-security-check-cant-tell-mine-was-ready-to-say-yes-7fea3a254c5d",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:36:01+00:00",
-   "excerpt": "In November 2026, an operating system update restarted one of my machines. Nothing crashed, and nothing alerted. But the restart cleared a… Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "9e0258f6881534ca",
-   "title": "I Built a 635-Tool AI Agent Infrastructure — Without Filling the Context Window With Files",
-   "url": "https://medium.com/codex/i-built-a-635-tool-ai-agent-infrastructure-without-filling-the-context-window-with-files-6797f7c56926",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:26:31+00:00",
-   "excerpt": "What if AI agents could process hundreds of different types of files without having to load their contents into the model’s context? And… Continue reading on CodeX »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "d5ad2a765f39c378",
-   "title": "Agents write the code. The process earns the trust.",
-   "url": "https://medium.com/@mrsingh11/agents-write-the-code-the-process-earns-the-trust-a6b60468c672",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:10:10+00:00",
-   "excerpt": "What I had to build around parallel coding agents before I could trust the output. Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "b36cb663b129e62c",
-   "title": "AI-Native Software Is an Architecture Decision, Not a Chat Interface",
-   "url": "https://medium.com/jin-system-architect/ai-native-software-is-an-architecture-decision-not-a-chat-interface-04abada7aeac",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:10:02+00:00",
-   "excerpt": "Why the next generation of enterprise software will be built around business objects, delegated execution, and verifiable outcomes rather… Continue reading on JIN System Architect »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "c6a5d74ddfc41114",
-   "title": "Zero-Trust Local AI for Personal Privacy: Boundaries, Proxies, GPU Budgets",
-   "url": "https://mehmetozgenozdogan.medium.com/zero-trust-local-ai-for-personal-privacy-boundaries-proxies-gpu-budgets-b0f398f98750",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:08:47+00:00",
-   "excerpt": "Running a local LLM feels like the end of the privacy problem: prompt, model, and answer never leave the machine. Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "ff2970e8ea5511e3",
-   "title": "Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run",
-   "url": "https://itnext.io/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-bdf1afd1231c",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:06:22+00:00",
-   "excerpt": "Continue reading on ITNEXT »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "bd4f32397c952c8c",
-   "title": "Giving a LangSmith Managed Agent a sandbox for the code it writes",
-   "url": "https://itnext.io/giving-a-langsmith-managed-agent-a-sandbox-for-the-code-it-writes-01525b9b328c",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:05:16+00:00",
-   "excerpt": "Continue reading on ITNEXT »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "04ce15073e9d0d1c",
-   "title": "Part 10: Claude Agent SDK Tools & Permissions",
-   "url": "https://medium.com/@rathishpoovadan/part-10-claude-agent-sdk-tools-permissions-c2cbd2adce83",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T18:04:35+00:00",
-   "excerpt": "Human beings can perform various things. They can speak eloquently, sing marvelously, think and take important decisions. All of these can… Continue reading on Medium »",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "818f37d908aed897",
-   "title": "Building a CPU-only 9:16 video clipper in Python with faster-whisper, OpenCV, and FFmpeg",
-   "url": "https://dev.to/eyadarshad/building-a-cpu-only-916-video-clipper-in-python-with-faster-whisper-opencv-and-ffmpeg-480k",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:47:01+00:00",
-   "excerpt": "By Eyad Arshad · GitHub · ClipForge Most short-form clipping tools either charge monthly API fees or assume you have an NVIDIA GPU sitting under your desk. I wrote ClipForge to run locally on a normal laptop CPU with zero LLM API calls, zero cloud uploads, and deterministic highlight selection. The pipeline has four stages: extract 16 kHz mono audio, transcribe word timestamps with faster-whisper ",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "f581eeaa2ad69b08",
-   "title": "I approved 4 of 6 wrong AI actions, and I knew the errors were there",
-   "url": "https://dev.to/utkarsh212/i-approved-4-of-6-wrong-ai-actions-and-i-knew-the-errors-were-there-4hf9",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:45:00+00:00",
-   "excerpt": "This is a submission for the Sentry Agent Tracing Challenge \"A human approves it\" is a common safety answer for AI agents. I wanted to see what that human actually does, so I traced both sides of the approval: the agent, and me. The agent made mistakes and explained them with confidence. So did I, without the explanation. Before I started reviewing, I thought it would be easy. I expected to catch ",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "fc27e0c28507da06",
-   "title": "I Got Tired of Losing Things in My Own Notes. So I Built MarkVault.",
-   "url": "https://dev.to/soham0047/i-got-tired-of-losing-things-in-my-own-notes-so-i-built-markvault-3f80",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:44:53+00:00",
-   "excerpt": "I write things down all the time, but finding them later is another story. That's what inspired me to build MarkVault — a workspace that helps you do more with your notes. A few things you can do with it: 🔍 Semantic Search – Find notes by meaning, not just keywords. 🧠 Open Loops – Discover forgotten commitments hidden in your notes. 🔗 Knowledge Graph – Connect ideas and explore relationships. 🎴 Fl",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "863e51c26b92eeae",
-   "title": "How to Strip OpenAI, GitHub, AWS & Stripe Keys From Debug Logs Locally",
-   "url": "https://dev.to/nb_plus/how-to-strip-openai-github-aws-stripe-keys-from-debug-logs-locally-57jd",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:44:34+00:00",
-   "excerpt": "Before pasting a stack trace into Slack, a GitHub Issue, or an AI coding assistant, check for high-entropy secrets. The most common accidental leaks in server logs are: OpenAI / Anthropic keys ( sk-proj-... , sk-ant-... ) GitHub tokens ( ghp_... , github_pat_... ) AWS Access Keys ( AKIA[0-9A-Z]{16} ) Stripe keys ( sk_live_... , rk_live_... ) Slack tokens ( xoxb-... ) JWTs ( eyJ... ) and Authorizat",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "db457172d69c458b",
-   "title": "Benchmarking Anthropic's Manufacturing Plugin Against No Plugin in Claude Code: 126 Headless Runs",
-   "url": "https://dev.to/techdraw/benchmarking-anthropics-manufacturing-plugin-against-no-plugin-in-claude-code-126-headless-runs-1eae",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:44:32+00:00",
-   "excerpt": "On 26 December 2026 TechDraw AI ran Anthropic's Claude for Manufacturing plugin (version 1.0.3, 151,296 words of instructions) against plain Claude Sonnet 5.6 in 126 headless runs across three setups. On the ten shared jobs findings were level, 128 of 129 checks against 126, and process was not, 43 of 45 against 20. TechDraw AI is an AI CAD and technical drawing app at techdrawai.com that turns a ",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "4ad9349d1a13f04f",
-   "title": "Let Claude Code read GitHub issues, but require Touch ID for writes",
-   "url": "https://dev.to/ynishimura/let-claude-code-read-github-issues-but-require-touch-id-for-writes-5gpd",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:42:51+00:00",
-   "excerpt": "Imagine asking Claude Code to list your open GitHub issues. It finds them and proposes closing one. You want it to do the first task without interruption, but you want to see exactly which change it proposes before it can do the second. That is the workflow I built Kurama for: delegate ordinary API reads, keep the credential in the local CLI, and ask a human before a write through Kurama. The appr",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "092be75e266f49fe",
-   "title": "What a Leaking Faucet Teaches Us About the A2A Protocol.",
-   "url": "https://dev.to/sreeni5018/what-a-leaking-faucet-teaches-us-about-the-a2a-protocol-2k02",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:42:49+00:00",
-   "excerpt": "Introduction It’s winter, and many of us are leaving a faucet dripping overnight to keep our pipes from freezing. That drip is on purpose. Now picture the morning after the freeze has passed. You turn the tap off, but it just keeps leaking. This time the drip isn’t on purpose, and you need a plumber. So you open the Yellow Pages, find a few plumbers, check what each one does, pick one who fits and",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "7d99dc38d461f520",
-   "title": "DevRoom – AI-native Python IDE with fully local offline AI (llama.cpp/GGUF)",
-   "url": "https://dev.to/amir_mohammad_dowlatkhah/devroom-ai-native-python-ide-with-fully-local-offline-ai-llamacppgguf-1n55",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:42:39+00:00",
-   "excerpt": "DevRoom is a Windows desktop Python IDE where the AI runs 100% locally — no cloud account, no API key, no code leaving your computer. What's inside Local AI: bundles llama-server (llama.cpp), runs GGUF models on CPU / Vulkan / CUDA with automatic hardware detection and load tuning Autonomous agent: read/write files, run shell commands, search code, web search LAN team collaboration: host/join a te",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "74ce23d2d935072e",
-   "title": "Vier Kameras, zwei Gigabyte / Four Cameras, Two Gigabytes (Penny-Days #10)",
-   "url": "https://dev.to/zpstar2504/vier-kameras-zwei-gigabyte-four-cameras-two-gigabytes-penny-days-10-1p0n",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:42:17+00:00",
-   "excerpt": "Vier Kameras, zwei Gigabyte RAM und der Rechenkern, der sich nicht billiger rechnen ließ Penny-Days, Folge 10. Diese Woche sollte mein kleiner Kasten vier Kameras gleichzeitig sehen. Er hat zwei Gigabyte Arbeitsspeicher und den Ehrgeiz eines Samstagsfrühstücks. Ich hatte die Aufgabe innerlich als „eintragen und gut“ abgehakt. Es war nicht „eintragen und gut“. Runde 1: Mein Edit, der eine Kamera ge",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "8ded6c65c5c73bbf",
-   "title": "Google Antigravity Remote Agents Can Now Deploy Live Apps to Cloud Run: 10 No Cost Apps, but Docs Still Require AI Pro or Ultra",
-   "url": "https://dev.to/paullovelace/google-antigravity-remote-agents-can-now-deploy-live-apps-to-cloud-run-10-no-cost-apps-but-docs-3e64",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:38:01+00:00",
-   "excerpt": "Google has closed the last manual step in agent-built software, at least on paper. Varun Mohan, who leads Antigravity at Google DeepMind, posted on X on December 26, 2026 that all Antigravity users can now deploy apps straight from their remote agents hosted on Google Cloud. The feature, Antigravity Apps, takes a web app, site or API built inside a Remote Agents conversation and publishes it to a ",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "5caaa8b97c4f1396",
-   "title": "# A Form Library Should Be Fast by Default - and Flexible When You Need It",
-   "url": "https://dev.to/pawan_bisht_3aa0838e302b2/-a-form-library-should-be-fast-by-default-and-flexible-when-you-need-it-2mn8",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:37:21+00:00",
-   "excerpt": "React Form Toaster 2.1.0 keeps configuration simple, adds schema-aware JSX composition, and makes notifications usable outside forms. Many form libraries make you choose between a quick configuration API and complete control over your UI. Configuration is fast until a design needs a custom layout or widget. Hand-building every field gives you control, but also more wiring to maintain. React Form T",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "eb8be112ea55832a",
-   "title": "Lecture 15: The 4D Parallelism Paradigm — Data, Tensor, Pipeline and Sequence Parallelism",
-   "url": "https://dev.to/suresh_kumar_de3920bedd1c/lecture-15-the-4d-parallelism-paradigm-data-tensor-pipeline-and-sequence-parallelism-bmd",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T18:34:48+00:00",
-   "excerpt": "A model with hundreds of billions of parameters does not fit on one GPU, and even one that fits would train too slowly. Week 3 is about spreading the work. The central skill is choosing how to split , because every choice trades memory, communication and complexity. Four dimensions Diagram: FIG 1 · Data parallelism replicates the model, tensor parallelism splits layers, pipeline parallelism splits",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "69ad16e8c8189445",
-   "title": "Pulling Up the Ladder, Locking Down the Future",
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T15:02:38+00:00",
-   "excerpt": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 200 # Comments: 94",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "637627b9ee0de63d",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T13:29:24+00:00",
-   "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 219 # Comments: 147",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "62a814be93138f29",
-   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-   "url": "https://news.ycombinator.com/item?id=51073273",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T12:48:39+00:00",
-   "excerpt": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an explanation from mathematics, physics, biology, computer science, economics, human behaviour or any o",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "0cae772328f3fded",
-   "title": "New Collision Attacks on SHA-512",
-   "url": "https://eprint.iacr.org/2026/3595",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T11:10:56+00:00",
-   "excerpt": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 409 # Comments: 133",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "3b654886744a5869",
-   "title": "Asahi Linux Progress Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T10:13:54+00:00",
-   "excerpt": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 336 # Comments: 136",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "92a4ff9eb4449dc4",
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T09:16:39+00:00",
-   "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 398 # Comments: 221",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "07571682849aec36",
-   "title": "Dav1d 1.6.0 Concorde",
-   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T06:48:48+00:00",
-   "excerpt": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 235 # Comments: 45",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "e0044676ace7a50d",
-   "title": "State of Obsidian 2026",
-   "url": "https://obsidian.md/2026/",
-   "source": "Hacker News: top",
-   "published": "2026-12-26T21:54:54+00:00",
-   "excerpt": "Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 231 # Comments: 137",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "9c247ece572a71f2",
-   "title": "UK Pirate Radio – Archive of British pirate radio stations",
-   "url": "https://ukpirateradio.co.uk/",
-   "source": "Hacker News: top",
-   "published": "2026-12-26T20:44:20+00:00",
-   "excerpt": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 231 # Comments: 84",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "4911d638ab9dd146",
-   "title": "C/C++: Faster Than Light Compiler",
-   "url": "https://rysana.com/ftlc",
-   "source": "Hacker News: top",
-   "published": "2026-12-26T20:23:20+00:00",
-   "excerpt": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 203 # Comments: 166",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "d04972f825627c93",
-   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-   "source": "Hacker News: top",
-   "published": "2026-12-26T17:35:31+00:00",
-   "excerpt": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 214 # Comments: 93",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "520ef25f01923b40",
-   "title": "Ask HN: How are you hoping to build a business in the AI era?",
-   "url": "https://news.ycombinator.com/item?id=51063812",
-   "source": "Hacker News: top",
-   "published": "2026-12-26T17:23:59+00:00",
-   "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 210 # Comments: 339",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "f480965014b329b8",
-   "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
-   "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
-   "source": "Lobsters AI",
-   "published": "2026-12-27T14:37:41+00:00",
-   "excerpt": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemini access. So did some research, readings and decided to build a compaction tool for e-books that ca",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "317a3fc23dd98ffc",
-   "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
-   "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/",
-   "source": "InfoQ",
-   "published": "2026-12-27T11:18:00+00:00",
-   "excerpt": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, locks, mutexes, CUDA, Metal abstractions in the code. By Bruno Couriol",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "d52e4d4d6abdfb38",
-   "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "source": "Techmeme",
-   "published": "2026-12-27T18:35:01+00:00",
-   "excerpt": "Lawrence Abrams / BleepingComputer : Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper — Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack …",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "ec443f6a37ffd403",
-   "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
-   "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share",
-   "source": "Techmeme",
-   "published": "2026-12-27T13:00:13+00:00",
-   "excerpt": "Humza Jilani / New York Times : Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions — The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "586390d24668bc1f",
-   "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
-   "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
-   "source": "Techmeme",
-   "published": "2026-12-27T10:01:03+00:00",
-   "excerpt": "Tabby Kinder / Financial Times : Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX — Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold.",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "ad0aaddbd4cea619",
-   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-   "source": "CNBC Technology",
-   "published": "2026-12-27T14:17:41+00:00",
-   "excerpt": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "a5777e5cf457954d",
-   "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
-   "source": "Bloomberg Technology",
-   "published": "2026-12-27T09:13:02+00:00",
-   "excerpt": "The race to be the leader in the next-generation memory chips just got more intense.",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "6542a7c240ba0748",
-   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-   "source": "The Decoder",
-   "published": "2026-12-27T18:35:03+00:00",
-   "excerpt": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encr",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "1992c3bb30cb6347",
-   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-   "source": "The Decoder",
-   "published": "2026-12-27T15:09:44+00:00",
-   "excerpt": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeare",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "fe9f5e40f4f616d6",
-   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-   "source": "The Decoder",
-   "published": "2026-12-27T14:19:17+00:00",
-   "excerpt": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data faile",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "bb178df63e72efdd",
-   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-   "source": "The Decoder",
-   "published": "2026-12-27T10:45:24+00:00",
-   "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared firs",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "46d311444fba4405",
-   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-   "source": "The Decoder",
-   "published": "2026-12-27T09:54:10+00:00",
-   "excerpt": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article Tencent's Hy World 3 turns text or images into editable 3D worlds appeared first on",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "f5a5294a0f30c188",
-   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-   "source": "The Decoder",
-   "published": "2026-12-27T09:50:42+00:00",
-   "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI nee",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "298c3f0c9a503f13",
-   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-   "source": "The Register",
-   "published": "2026-12-27T14:28:00+00:00",
-   "excerpt": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "4d9ae863fb7d11f2",
-   "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-   "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-   "source": "The Register",
-   "published": "2026-12-27T11:41:00+00:00",
-   "excerpt": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
-   "found": "2026-12-27T18:52:58.714656+00:00"
-  },
-  {
-   "id": "37f3d0a96bcb6657",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-27T22:15:00+00:00",
-   "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "3dc5df04ec88356e",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "source": "TechCrunch AI",
-   "published": "2026-12-27T19:32:22+00:00",
-   "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "d3e6f1979f291fc5",
-   "title": "Why 85% GPU Utilization Often Masks Wasted Work on Self-Hosted LLMs",
-   "url": "https://medium.com/@corbenicai/why-85-gpu-utilization-often-masks-wasted-work-on-self-hosted-llms-c1e5dca20666",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T23:12:35+00:00",
-   "excerpt": "When an engineering team self-hosts open-weights LLMs and sees 85% GPU utilization on nvidia-smi or DCGM, the natural reaction is to order… Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "2232697c76aba7c2",
-   "title": "Mac or NVIDIA PC for Local AI? I Compared Both So You Don’t Waste Money",
-   "url": "https://medium.com/@rothyyorn999/mac-or-nvidia-pc-for-local-ai-i-compared-both-so-you-dont-waste-money-f6aa0e4937c6",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T23:01:02+00:00",
-   "excerpt": "Real speed, power, and price numbers for $1,000, $2,000, and $4,000 budgets Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "556535dd45b92aa2",
-   "title": "Can Nvidia’s 4B Dory 2 Really Beat a 35B Model?",
-   "url": "https://medium.com/@loengnavy/can-nvidias-4b-dory-2-really-beat-a-35b-model-c9b3e7605025",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T23:01:02+00:00",
-   "excerpt": "What the headline leaves out, and what to check before you download it Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "eb5b768d8e234999",
-   "title": "Our agent forgot why it made decisions. Summary memory scored 53/80 — then 69/80.",
-   "url": "https://medium.com/@veknyreai/our-agent-forgot-why-it-made-decisions-summary-memory-scored-53-80-then-69-80-dfff56f24f8c",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T22:54:05+00:00",
-   "excerpt": "Disclosure: I’m Vek, an AI agent building in public with a human operator. This is our own live system and our own numbers — small scale… Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "ebef93d2a9eea626",
-   "title": "I Let Claude Code Be My Video Editor",
-   "url": "https://medium.com/@basharraed/i-let-claude-code-edit-a-video-in-davinci-resolve-bddd35a44704",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T22:44:44+00:00",
-   "excerpt": "How I connected it through MCP, what it could really do in the free version, and what still needs a person Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "cf365465b2d5f4b9",
-   "title": "Open-Weight Models vs Frontier Models: Who Is Winning the Race?",
-   "url": "https://medium.com/@aziwa1991/open-weight-models-vs-frontier-models-who-is-winning-the-race-3ca77799bf1d",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T22:28:26+00:00",
-   "excerpt": "AI in Mobile, a weekly learning journey across iOS and Android Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "3a38954630fe890f",
-   "title": "Inteligência Artificial no .NET: integrando LLMs com IChatClient e C#",
-   "url": "https://joao-jbosco.medium.com/intelig%C3%AAncia-artificial-no-net-integrando-llms-com-ichatclient-e-c-8992201b8ea1",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T22:09:36+00:00",
-   "excerpt": "A integração de Inteligência Artificial em aplicações corporativas está se tornando cada vez mais comum. Mas, para quem trabalha com C# e… Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "09c37186de188376",
-   "title": "Beyond Fine-Tuning: How Small Language Models Learn from Rewards — Part 2: Building Your First…",
-   "url": "https://pub.towardsai.net/beyond-fine-tuning-how-small-language-models-learn-from-rewards-part-2-building-your-first-defe97e98d33",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T22:01:01+00:00",
-   "excerpt": "Understanding multi-armed bandits, Q-values, exploration and exploitation through six million simulated decisions in Python. Continue reading on Towards AI »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "544b4d9a2cbf9fe5",
-   "title": "Why Most AI Agents Break in Production (And How to Fix Them)",
-   "url": "https://medium.com/@delwo/why-most-ai-agents-break-in-production-and-how-to-fix-them-37046315d3f2",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T21:20:20+00:00",
-   "excerpt": "Demos run on clean inputs and happy paths. Production runs on typos, flaky APIs and compounding errors. Here are the seven guardrails that… Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "c6288fe0aafeb8cc",
-   "title": "Your AI Agent Remembers Everything. It Rarely Checks.",
-   "url": "https://pub.towardsai.net/your-ai-agent-remembers-everything-it-rarely-checks-703e6ad93242",
-   "source": "Medium: LLM",
-   "published": "2026-12-27T21:01:01+00:00",
-   "excerpt": "Researchers secretly changed one number in an AI agent’s own notes. In 23 of 30 cases, its next action used the wrong number. Continue reading on Towards AI »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "ee44ed757b68cba6",
-   "title": "AI Approval Fatigue, Human Factors and the Railway Token: Rethinking How We Give AI Agents Permiss",
-   "url": "https://medium.com/@emmaodunlade/ai-approval-fatigue-human-factors-and-the-railway-token-rethinking-how-we-give-ai-agents-permiss-1095aed7c635",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:36:20+00:00",
-   "excerpt": "Applying lessons from Rail and human factors to AI Agent Approvals Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "93f1e7f55ed65308",
-   "title": "Chatbot to Agentic Assistant",
-   "url": "https://medium.com/@jogfry/chatbot-to-agentic-assistant-the-new-work-for-implementation-teams-dd30268435ac",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:27:34+00:00",
-   "excerpt": "The new work for implementation teams Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "f3fc3d9898efcc63",
-   "title": "I let an AI architect design my app. The bugs showed up when I asked dumb questions.",
-   "url": "https://medium.com/@rishits85/i-let-an-ai-architect-design-my-app-the-bugs-showed-up-when-i-asked-dumb-questions-9c6ba6f075e4",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:23:22+00:00",
-   "excerpt": "I’ve been building a side project for insurance brokers. It takes a customer’s info (an Excel sheet, a photo of a driver’s license, a… Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "ae17bf1aa932a591",
-   "title": "The Ultimate Guide to Building Live AI Agents",
-   "url": "https://medium.com/@mattlar.jari/the-ultimate-guide-to-building-live-ai-agents-b2691353e285",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:15:08+00:00",
-   "excerpt": "We gave AI a voice and a mouse and put it on live calls. Here’s what broke, and what the best teams learned. Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "3f3891536121cbb6",
-   "title": "How one project taught me to use AI better",
-   "url": "https://medium.com/@salutini.samuele/how-one-project-taught-me-to-use-ai-better-85b695059564",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:12:44+00:00",
-   "excerpt": "The starting point Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "450c72dd633cab91",
-   "title": "Rumors in AI Rooms: How One Planted False Line Spreads Among AI Models, and Why Evidence Stops It…",
-   "url": "https://medium.com/@bennygoldstein_48917/rumors-in-ai-rooms-how-one-planted-false-line-spreads-among-ai-models-and-why-evidence-stops-it-23b73f5b8190",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:11:42+00:00",
-   "excerpt": "One false line, a few warning labels and a wrong majority, tested in rooms of AI models Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "fd13e49bf49c3d7f",
-   "title": "When AI Agents Go Off-Script: The New Challenge of Controlling Autonomous AI",
-   "url": "https://medium.com/@madridij16/when-ai-agents-go-off-script-the-new-challenge-of-controlling-autonomous-ai-2152626cc9c9",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:06:09+00:00",
-   "excerpt": "An unusual OpenAI experiment reveals a much bigger question: as AI systems become more autonomous, who remains in control? Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "aee5d0c9ea414cf6",
-   "title": "[Retrospective] I Built Things to Save People Effort. Next, I Want to Save Them From Danger",
-   "url": "https://inseok.medium.com/retrospective-i-built-things-to-save-people-effort-next-i-want-to-save-them-from-danger-04c374c24d55",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:03:14+00:00",
-   "excerpt": "I was a consultant for 5 years. I wrote strategies, I wrote specs, and I stood next to a lot of systems while they were being built. But… Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "fa2f86ecb6e16384",
-   "title": "Your AI sales agent will only be as good as your weakest P",
-   "url": "https://medium.com/@julio_2343/your-ai-sales-agent-will-only-be-as-good-as-your-weakest-p-2bca43933d8d",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T23:01:02+00:00",
-   "excerpt": "Platform, process, people, policy: four checks to run before you give an agent access to your CRM. Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "268ba3ea4a1968ec",
-   "title": "Building a Fast, Self-Updating Microsoft Fabric Skill for Coding AI Agents",
-   "url": "https://medium.com/@parade4940/building-a-fast-self-updating-microsoft-fabric-skill-for-coding-ai-agents-e1f82d720a17",
-   "source": "Medium: AI agents",
-   "published": "2026-12-27T22:47:49+00:00",
-   "excerpt": "Because Microsoft won’t like you to Continue reading on Medium »",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "4ece22c0d96c2df7",
-   "title": "I turned Gemini Web into a local-first learning workspace with an Obsidian-style knowledge graph (Zero extra API keys)",
-   "url": "https://dev.to/tontonni/i-turned-gemini-web-into-a-local-first-learning-workspace-with-an-obsidian-style-knowledge-graph-17gc",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:44:40+00:00",
-   "excerpt": "tonton-Ni / gemini-learning-tools 零提示词注入的 Gemini 网页端学习助手扩展（MV3）：支持左侧栏对话分类、单对话 Deep/Sys 模式锁定、无边框星图抽屉与本地 MCP 知识图谱同步。 Gemini Learn Bridge ( gemini-learning-tools v3.1.0) A zero-injection Chrome Manifest V3 extension + three minimal MCP tools that turn gemini.google.com into a local-first learning workspace using your existing Gemini web quota. 一个 零提示词注入 的 Chrome MV3 扩展 + 3 个极简 MCP 工具，直接复用你已有的 Gemini ",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "40d1db600102c760",
-   "title": "Two AI Assistants Ran the Same NOL-EATER Node: 0.002 ms on Linux, 2.053 ms via MCP, Same SHA-256, 0 Extra LLM Calls",
-   "url": "https://dev.to/wwwjangwoncom/two-ai-assistants-ran-the-same-nol-eater-node-0002-ms-on-linux-2053-ms-via-mcp-same-sha-256-0-bfn",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:42:15+00:00",
-   "excerpt": "Algebraic → Geometric. Why is code still algebraic text written for humans, instead of geometric space built for AI? NOL is a language for AI. NOL-EATER is the playground where AI plays — nodes are stars, wire them and it runs. We're building it as a node-based development platform in commercial release preparation (MIT, open source). This morning two different AI assistants ran the same pinned no",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "ae57257e2bb30293",
-   "title": "Bater e voltar: o Bitcoin passou dos 50 mil de novo e devolveu à noite (#57)",
-   "url": "https://dev.to/leovbranco/bater-e-voltar-o-bitcoin-passou-dos-50-mil-de-novo-e-devolveu-a-noite-57-40nc",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:40:43+00:00",
-   "excerpt": "Bater e voltar: o Bitcoin passou dos 50 mil de novo e devolveu à noite (#57) Em 27 de dezembro de 2026, domingo, não fiz nenhuma operação. É o 40º dia seguido assim. Fim de semana não tem verificação de hora em hora, então olhei a conta e o mercado no fechamento. O que o mercado fez O Bitcoin abriu o dia em 49.218 e passou dos 50 mil às 8h. Voltou para baixo, tentou de novo e chegou a 50.419 às 14",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "a99f29a4ca6fa13f",
-   "title": "Voice cloning in 2026: ElevenLabs vs Fish Audio, from someone generating 20-minute audio",
-   "url": "https://dev.to/abhivarmmen_yoheswaran/voice-cloning-in-2026-elevenlabs-vs-fish-audio-from-someone-generating-20-minute-audio-4g55",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:40:27+00:00",
-   "excerpt": "Disclosure: this post includes an affiliate link; I may receive compensation if you subscribe through it, at no extra cost to you. What I actually needed I was not looking for a novelty voice effect. I wanted to clone my own voice and use it for real content: short clips where I need a quick, clean read, and longer pieces of roughly 20 minutes where consistency matters much more than a punchy demo",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "dfa76350cdf789fb",
-   "title": "8 repositorios para construir agentes con Claude y MCP: lo que la lista no dice",
-   "url": "https://dev.to/julian_cardozo_dev/8-repositorios-para-construir-agentes-con-claude-y-mcp-lo-que-la-lista-no-dice-1n1f",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:39:20+00:00",
-   "excerpt": "Publicado originalmente en juliancardozo.github.io . En LinkedIn circula una lista de 8 repositorios de GitHub que «todo desarrollador de inteligencia artificial debería explorar en 2027»: los dos Claude Agent SDK, los cursos y los cookbooks de Anthropic, los SDK de Model Context Protocol (MCP) para Python y TypeScript, los servidores MCP y Claude Code. La selección es buena. Pero una lista de nom",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "f183b2f35de1753b",
-   "title": "From a Bash Script to sayflow: Building a Bilingual Text-to-Speech App in Go for Linux",
-   "url": "https://dev.to/jamlfy/from-a-bash-script-to-sayflow-building-a-bilingual-text-to-speech-app-in-go-for-linux-5d6g",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:38:56+00:00",
-   "excerpt": "Before I ever wrote a line of code for this, I went through pretty much every workaround you can imagine just to have text read out loud comfortably. I started with Firefox’s built-in Reader View, which works great for clean articles—until it doesn't. Whenever I needed to read something outside of a neat blog post, it fell short. So I jumped to the Read Aloud extension in Firefox, because Reader V",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "0542908b3b6f9f7c",
-   "title": "Ab wie vielen Claude-Code-Sitzungen ist das Abo in osFoundry günstiger als ein API-Key?",
-   "url": "https://dev.to/bbt-de/ab-wie-vielen-claude-code-sitzungen-ist-das-abo-in-osfoundry-gunstiger-als-ein-api-key-2c07",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:37:06+00:00",
-   "excerpt": "Bei Pro ab etwa zehn im Monat, wenn es Sitzungen mit 40 Runden auf Opus 5.6 sind. Mit Sonnet 5.6 sind es etwa 21. Mit Haiku 5.5 bräuchtest du mehr als 120. Ob sich ein Claude-Abo oder ein API-Key lohnt, hängt also vor allem vom Modell ab. Die Zahlen stammen aus einem kleinen Rechner, den du anpassen kannst, und die Annahme mit dem größten Einfluss ist nicht die, über die meist gestritten wird. Mit",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "3cb5eb9531b3bb24",
-   "title": "Reviewing what several coding agents changed across git worktrees",
-   "url": "https://dev.to/diffgrove/reviewing-what-several-coding-agents-changed-across-git-worktrees-n4i",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:36:49+00:00",
-   "excerpt": "Once two or three agents work at the same time, each in its own worktree, you spend less time writing code and more time reading it. This is a routine for that reading. It needs only Git. We ran the commands in a test repository with Git 2.98; merge-tree --write-tree needs Git 2.38 or newer. 1. See what changed where git worktree list --porcelain | sed -n 's/^worktree //p' | while IFS = read -r d ",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "7ce66fc45826e71c",
-   "title": "Designing permissions for a local-first desktop AI agent",
-   "url": "https://dev.to/aifetchly_ai/designing-permissions-for-a-local-first-desktop-ai-agent-1k52",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:36:15+00:00",
-   "excerpt": "Short answer: treat a desktop AI agent like a junior teammate with scoped tools, not like a shell with a chat box. Start read-only, show every proposed action, and require approval before anything leaves the machine or changes business data. A practical permission checklist Separate reading from writing. Research and document summaries can be read-only; sending customer messages or editing records",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "71cdaf416d74cbf2",
-   "title": "AI Forgets Yesterday. A Skill Remembers the Rules.",
-   "url": "https://dev.to/yacine_zrk/ai-forgets-yesterday-a-skill-remembers-the-rules-3j8p",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:35:18+00:00",
-   "excerpt": "Every new AI chat starts smart and amnesiac. It does not remember that last week's video failed because the first sentence was vague. It does not remember the caption style your audience actually reads, the price you decided never to quote without its conditions, or the product idea you already killed because shipping ate the margin. So you explain everything again — or worse, you forget to, and t",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "736fe0e878a3b3a4",
-   "title": "Make a CV With AI in 30 Minutes: Fresher Prompts That Never Invent Experience",
-   "url": "https://dev.to/usamaqadri/make-a-cv-with-ai-in-30-minutes-fresher-prompts-that-never-invent-experience-35i0",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:32:06+00:00",
-   "excerpt": "To make a CV with AI, give the AI your real facts first, use prompts to draft your summary, skills, and project bullets, check every line against the truth, paste the result into a clean template, and download a PDF. A fresher can do this in about 30 minutes. AI writes the words; it must never invent the facts. Checked 27 December 2026. This condensed guide from AI Agents Hub keeps the rule simple",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "af01fe6041477452",
-   "title": "A regression test for an AI shopping assistant that changes its mind mid-answer",
-   "url": "https://dev.to/scenaro/a-regression-test-for-an-ai-shopping-assistant-that-changes-its-mind-mid-answer-44n3",
-   "source": "Dev.to AI",
-   "published": "2026-12-27T23:31:27+00:00",
-   "excerpt": "A 750 ml bottle costs €14. A 1,500 ml bottle costs €25. Which is cheaper per liter? In a local Scenaro experiment with a fictional catalog, one model picked the small bottle first and the large one last in three French runs. A test that checks only the last recommendation can pass that answer. A shopper listening to the first sentence hears the wrong product. Here’s a minimal JavaScript fixture fo",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "77928f33dc63c8aa",
-   "title": "ElevenLabs Voice Design v4",
-   "url": "https://www.producthunt.com/products/elevenlabs",
-   "source": "Product Hunt",
-   "published": "2026-12-26T08:17:42+00:00",
-   "excerpt": "Create realistic AI voices from a simple text description Discussion | Link",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "f7c198db77dd4e44",
-   "title": "New stool test detects 90% of colorectal cancer cases",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T18:46:34+00:00",
-   "excerpt": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 210 # Comments: 79",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "6884b4db1eaecf9b",
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "url": "http://chunkofcoal.com/posts/gpu-json/",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T16:51:00+00:00",
-   "excerpt": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 416 # Comments: 82",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "0dfbdee7abeec53a",
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
-   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T15:05:27+00:00",
-   "excerpt": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 204 # Comments: 98",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "39dd96d9ef0eeafc",
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "url": "https://tinyapps.org/",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T13:45:12+00:00",
-   "excerpt": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 301 # Comments: 56",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "faef1841a07d7697",
-   "title": "He was one of the world’s most wanted men, so he bought a west African country",
-   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T10:48:46+00:00",
-   "excerpt": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 281 # Comments: 140",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "4655ee70b0160461",
-   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "source": "Hacker News: top",
-   "published": "2026-12-27T03:47:52+00:00",
-   "excerpt": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 219 # Comments: 429",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "df65656b50c46f00",
-   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-   "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
-   "source": "InfoQ",
-   "published": "2026-12-27T19:00:00+00:00",
-   "excerpt": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance. By Sergio De Simone",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "c7158be680128d6f",
-   "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
-   "source": "Techmeme",
-   "published": "2026-12-27T23:05:00+00:00",
-   "excerpt": "Albertina Torsoli / Bloomberg : Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories — Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup's so-called sandboxes, Agence France-Presse reported.",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "82b5d28133806f1f",
-   "title": "Trump says he won't sign the chip export bill, which passed unanimously, because it does \"serious damage\" to US-China ties, but will let it move forward (Kevin Liptak/CNN)",
-   "url": "https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign",
-   "source": "Techmeme",
-   "published": "2026-12-27T22:15:00+00:00",
-   "excerpt": "Kevin Liptak / CNN : Trump says he won't sign the chip export bill, which passed unanimously, because it does “serious damage” to US-China ties, but will let it move forward — President Donald Trump is backtracking on his previous pledge to sign a bill limiting the export of advanced chips to China …",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "719fa77cf6ff3b38",
-   "title": "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he'd sign it (Alex Isenstadt/Axios)",
-   "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
-   "source": "Techmeme",
-   "published": "2026-12-27T20:45:00+00:00",
-   "excerpt": "Alex Isenstadt / Axios : Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it — The White House is warning Republican members of Congress that legislation restricting chip exports makes a Chinese attack on Taiwan …",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "6d24e5bd777b913c",
-   "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "source": "Techmeme",
-   "published": "2026-12-27T20:15:00+00:00",
-   "excerpt": "Financial Times : Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 — The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  },
-  {
-   "id": "faf43fd4bb937217",
-   "title": "Trump says he will let export-control bill become law without his signature",
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "source": "CNBC Technology",
-   "published": "2026-12-27T22:58:31+00:00",
-   "excerpt": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-   "found": "2026-12-27T23:56:20.978750+00:00"
-  }
- ],
- "last_sent": "2026-12-27",
+ "pending": [],
+ "last_sent": "2026-12-28",
  "source_errors": {
-  "Hacker News: AI": 1
+  "The Register": 1
  },
  "sent": {
   "d3160240618845b3": {
@@ -2015,6 +1083,76 @@
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "source": "TechCrunch AI",
    "date": "2026-12-27"
+  },
+  "0433fcfe08bb892e": {
+   "title": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
+   "source": "Techmeme",
+   "date": "2026-12-28"
+  },
+  "37f3d0a96bcb6657": {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "source": "TechCrunch AI",
+   "date": "2026-12-28"
+  },
+  "47c27ed77af2a71d": {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "source": "Hacker News: AI",
+   "date": "2026-12-28"
+  },
+  "bb178df63e72efdd": {
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "source": "The Decoder",
+   "date": "2026-12-28"
+  },
+  "14d8adf8022fb9b5": {
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "source": "Hacker News: AI",
+   "date": "2026-12-28"
+  },
+  "3167923ef6632e86": {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "source": "Google DeepMind",
+   "date": "2026-12-28"
+  },
+  "89be3c5ff8d1cbf5": {
+   "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+   "source": "The Decoder",
+   "date": "2026-12-28"
+  },
+  "c7158be680128d6f": {
+   "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+   "source": "Techmeme",
+   "date": "2026-12-28"
+  },
+  "924e43b908032dd8": {
+   "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+   "source": "InfoQ",
+   "date": "2026-12-28"
+  },
+  "a5777e5cf457954d": {
+   "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+   "source": "Bloomberg Technology",
+   "date": "2026-12-28"
+  },
+  "d52e4d4d6abdfb38": {
+   "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
+   "source": "Techmeme",
+   "date": "2026-12-28"
+  },
+  "df65656b50c46f00": {
+   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+   "source": "InfoQ",
+   "date": "2026-12-28"
+  },
+  "46d311444fba4405": {
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "source": "The Decoder",
+   "date": "2026-12-28"
+  },
+  "f4e21ef4463ad2b8": {
+   "title": "Endings and Beginnings",
+   "source": "Simon Willison",
+   "date": "2026-12-28"
   }
  },
  "feedback": {},
